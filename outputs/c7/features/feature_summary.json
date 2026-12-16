@@ -1,0 +1,55 @@
+{
+    "feature_representations": {
+        "tfidf": {
+            "train": [
+                276,
+                574
+            ],
+            "validation": [
+                60,
+                574
+            ],
+            "test": [
+                64,
+                574
+            ]
+        },
+        "word2vec_mean": {
+            "train": [
+                276,
+                100
+            ],
+            "validation": [
+                60,
+                100
+            ],
+            "test": [
+                64,
+                100
+            ]
+        },
+        "word2vec_tfidf_weighted": {
+            "train": [
+                276,
+                100
+            ],
+            "validation": [
+                60,
+                100
+            ],
+            "test": [
+                64,
+                100
+            ]
+        }
+    },
+    "word2vec_configuration": {
+        "architecture": "Skip-gram",
+        "vector_size": 100,
+        "window": 5,
+        "min_count": 1,
+        "epochs": 30,
+        "seed": 42
+    },
+    "training_data_only": true
+}

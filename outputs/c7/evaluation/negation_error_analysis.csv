@@ -1,0 +1,4 @@
+feedback_id,feedback_text,true_label,predicted_label,correct,representation,algorithm,contains_negation
+FB_0121,The technical discussion highlighted unclear communication skills and is not recommended for the next interview round.,0,1,False,tfidf,neural_network,True
+FB_0121,The technical discussion highlighted unclear communication skills and is not recommended for the next interview round.,0,1,False,word2vec_mean,neural_network,True
+FB_0121,The technical discussion highlighted unclear communication skills and is not recommended for the next interview round.,0,1,False,word2vec_tfidf_weighted,neural_network,True

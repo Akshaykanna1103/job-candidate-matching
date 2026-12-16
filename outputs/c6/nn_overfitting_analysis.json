@@ -1,0 +1,9 @@
+{
+    "final_train_loss": 0.030265618309323103,
+    "final_validation_loss": 0.029855573624117705,
+    "validation_minus_training_loss": -0.00041004468520539766,
+    "final_train_accuracy": 0.9976190476190476,
+    "final_validation_accuracy": 0.9962962962962963,
+    "training_minus_validation_accuracy": 0.001322751322751281,
+    "interpretation": "Validation loss is not higher than training loss."
+}

@@ -1,0 +1,16 @@
+{
+    "number_of_methods": 17,
+    "splits": [
+        "train",
+        "validation",
+        "test"
+    ],
+    "metrics": [
+        "Precision@5",
+        "Recall@5",
+        "MAP",
+        "NDCG@10",
+        "MRR"
+    ],
+    "model_selection": "Use validation metrics for model selection. Use test metrics for final evaluation."
+}

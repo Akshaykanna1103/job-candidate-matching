@@ -1,0 +1,4 @@
+model,accuracy,precision_macro,recall_macro,macro_f1,training_time_seconds
+Scratch SVM L2,1.0,1.0,1.0,1.0,0.06760166701860726
+Scratch SVM L1,1.0,1.0,1.0,1.0,0.06614912499208003
+Sklearn LinearSVC,1.0,1.0,1.0,1.0,0.0030304579995572567

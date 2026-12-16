@@ -1,0 +1,59 @@
+{
+    "test_samples": 270,
+    "test_label_distribution": {
+        "0": 225,
+        "1": 45
+    },
+    "selected_nn_configuration": {
+        "input_size": 4,
+        "hidden_size": 8,
+        "learning_rate": 0.01,
+        "epochs": 100,
+        "batch_size": 32,
+        "lambda_reg": 0.001,
+        "random_state": 42,
+        "selected_metric": "validation_macro_f1",
+        "best_validation_macro_f1": 0.9933919087593921,
+        "training_time_seconds": 0.09295462499721907,
+        "features": [
+            "tfidf_similarity",
+            "word2vec_similarity",
+            "skill_jaccard",
+            "skill_fuzzy"
+        ]
+    },
+    "test_metrics": {
+        "scratch_svm_l2": {
+            "accuracy": 1.0,
+            "precision_macro": 1.0,
+            "recall_macro": 1.0,
+            "macro_f1": 1.0
+        },
+        "neural_network_scaled": {
+            "accuracy": 1.0,
+            "precision_macro": 1.0,
+            "recall_macro": 1.0,
+            "macro_f1": 1.0
+        },
+        "neural_network_unscaled": {
+            "accuracy": 0.9407407407407408,
+            "precision_macro": 0.8933333333333333,
+            "recall_macro": 0.8933333333333333,
+            "macro_f1": 0.8933333333333333
+        }
+    },
+    "training_times_seconds": {
+        "scratch_svm_l2": 0.06760166701860726,
+        "neural_network_scaled": 0.09295462499721907,
+        "neural_network_unscaled": 0.09466416700161062
+    },
+    "overfitting_analysis": {
+        "final_train_loss": 0.030265618309323103,
+        "final_validation_loss": 0.029855573624117705,
+        "validation_minus_training_loss": -0.00041004468520539766,
+        "final_train_accuracy": 0.9976190476190476,
+        "final_validation_accuracy": 0.9962962962962963,
+        "training_minus_validation_accuracy": 0.001322751322751281,
+        "interpretation": "Validation loss is not higher than training loss."
+    }
+}

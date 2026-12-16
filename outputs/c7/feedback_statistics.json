@@ -1,0 +1,14 @@
+{
+    "total_samples": 400,
+    "positive_samples": 200,
+    "negative_samples": 200,
+    "class_distribution": {
+        "negative": 200,
+        "positive": 200
+    },
+    "average_feedback_words": 18.2525,
+    "unique_feedback_texts": 343,
+    "duplicate_feedback_texts": 57,
+    "random_state": 42,
+    "dataset_type": "Synthetic recruiter feedback"
+}

@@ -1,0 +1,158 @@
+jd_skill,cv_skill,label,exact_prediction,jaccard_score,jaccard_prediction,rapidfuzz_score,rapidfuzz_prediction,method,error_type
+continuous integration,CI,1,0,0.0,0,16.666666666666664,0,exact_canonical,False Negative
+continuous delivery,CD,1,0,0.0,0,19.047619047619047,0,exact_canonical,False Negative
+infrastructure as code,IaC,1,0,0.0,0,24.0,0,exact_canonical,False Negative
+business intelligence,BI,1,0,0.0,0,17.391304347826086,0,exact_canonical,False Negative
+extract transform load,ETL,1,0,0.0,0,24.0,0,exact_canonical,False Negative
+extract load transform,ELT,1,0,0.0,0,24.0,0,exact_canonical,False Negative
+user experience design,UX design,1,0,0.25,0,58.06451612903225,0,exact_canonical,False Negative
+user interface design,UI design,1,0,0.25,0,60.0,0,exact_canonical,False Negative
+single page application,SPA,1,0,0.0,0,23.076923076923073,0,exact_canonical,False Negative
+server side rendering,SSR,1,0,0.0,0,25.0,0,exact_canonical,False Negative
+static site generation,SSG,1,0,0.0,0,24.0,0,exact_canonical,False Negative
+object relational mapping,ORM,1,0,0.0,0,21.42857142857143,0,exact_canonical,False Negative
+create read update delete,CRUD,1,0,0.0,0,27.586206896551722,0,exact_canonical,False Negative
+role based access control,RBAC,1,0,0.0,0,27.586206896551722,0,exact_canonical,False Negative
+attribute based access control,ABAC,1,0,0.0,0,23.529411764705888,0,exact_canonical,False Negative
+domain name system,DNS,1,0,0.0,0,28.57142857142857,0,exact_canonical,False Negative
+hypertext transfer protocol,HTTP,1,0,0.0,0,25.806451612903224,0,exact_canonical,False Negative
+transport layer security,TLS,1,0,0.0,0,22.22222222222222,0,exact_canonical,False Negative
+transmission control protocol,TCP,1,0,0.0,0,18.75,0,exact_canonical,False Negative
+user datagram protocol,UDP,1,0,0.0,0,24.0,0,exact_canonical,False Negative
+representational state transfer,REST,1,0,0.0,0,22.857142857142854,0,exact_canonical,False Negative
+javascript object notation,JSON,1,0,0.0,0,26.66666666666667,0,exact_canonical,False Negative
+extensible markup language,XML,1,0,0.0,0,20.68965517241379,0,exact_canonical,False Negative
+asynchronous programming,async programming,1,0,0.3333333333333333,0,82.92682926829268,0,exact_canonical,False Negative
+event driven architecture,event based architecture,1,0,0.5,1,81.63265306122449,0,exact_canonical,False Negative
+microservice architecture,microservices architecture,1,0,0.3333333333333333,0,98.0392156862745,1,exact_canonical,False Negative
+distributed version control,distributed source control,1,0,0.5,1,83.01886792452831,0,exact_canonical,False Negative
+automated software deployment,deployment automation,1,0,0.25,0,40.0,0,exact_canonical,False Negative
+application performance monitoring,APM,1,0,0.0,0,16.216216216216218,0,exact_canonical,False Negative
+end to end testing,E2E testing,1,0,0.25,0,68.96551724137932,0,exact_canonical,False Negative
+unit testing,component level testing,1,0,0.25,0,57.14285714285714,0,exact_canonical,False Negative
+acceptance testing,user acceptance testing,1,0,0.6666666666666666,1,87.8048780487805,1,exact_canonical,False Negative
+natural language generation,NLG,1,0,0.0,0,19.999999999999996,0,exact_canonical,False Negative
+named entity recognition,NER,1,0,0.0,0,22.22222222222222,0,exact_canonical,False Negative
+optical character recognition,OCR,1,0,0.0,0,18.75,0,exact_canonical,False Negative
+automatic speech recognition,ASR,1,0,0.0,0,19.354838709677423,0,exact_canonical,False Negative
+text to speech,TTS,1,0,0.0,0,35.29411764705882,0,exact_canonical,False Negative
+speech to text,STT,1,0,0.0,0,35.29411764705882,0,exact_canonical,False Negative
+principal component analysis,PCA,1,0,0.0,0,19.354838709677423,0,exact_canonical,False Negative
+linear discriminant analysis,LDA,1,0,0.0,0,19.354838709677423,0,exact_canonical,False Negative
+support vector machine,SVM,1,0,0.0,0,24.0,0,exact_canonical,False Negative
+k nearest neighbors,KNN,1,0,0.0,0,27.27272727272727,0,exact_canonical,False Negative
+convolutional neural network,CNN,1,0,0.0,0,19.354838709677423,0,exact_canonical,False Negative
+recurrent neural network,RNN,1,0,0.0,0,22.22222222222222,0,exact_canonical,False Negative
+long short term memory,LSTM,1,0,0.0,0,30.76923076923077,0,exact_canonical,False Negative
+gated recurrent unit,GRU,1,0,0.0,0,26.086956521739136,0,exact_canonical,False Negative
+generative adversarial network,GAN,1,0,0.0,0,18.181818181818176,0,exact_canonical,False Negative
+reinforcement learning from human feedback,RLHF,1,0,0.0,0,17.391304347826086,0,exact_canonical,False Negative
+multi factor authentication,MFA,1,0,0.0,0,19.999999999999996,0,exact_canonical,False Negative
+single sign on,SSO,1,0,0.0,0,35.29411764705882,0,exact_canonical,False Negative
+continuous integration,CI,1,0,0.0,0,16.666666666666664,0,jaccard,False Negative
+continuous delivery,CD,1,0,0.0,0,19.047619047619047,0,jaccard,False Negative
+infrastructure as code,IaC,1,0,0.0,0,24.0,0,jaccard,False Negative
+business intelligence,BI,1,0,0.0,0,17.391304347826086,0,jaccard,False Negative
+extract transform load,ETL,1,0,0.0,0,24.0,0,jaccard,False Negative
+extract load transform,ELT,1,0,0.0,0,24.0,0,jaccard,False Negative
+user experience design,UX design,1,0,0.25,0,58.06451612903225,0,jaccard,False Negative
+user interface design,UI design,1,0,0.25,0,60.0,0,jaccard,False Negative
+single page application,SPA,1,0,0.0,0,23.076923076923073,0,jaccard,False Negative
+server side rendering,SSR,1,0,0.0,0,25.0,0,jaccard,False Negative
+static site generation,SSG,1,0,0.0,0,24.0,0,jaccard,False Negative
+object relational mapping,ORM,1,0,0.0,0,21.42857142857143,0,jaccard,False Negative
+create read update delete,CRUD,1,0,0.0,0,27.586206896551722,0,jaccard,False Negative
+role based access control,RBAC,1,0,0.0,0,27.586206896551722,0,jaccard,False Negative
+attribute based access control,ABAC,1,0,0.0,0,23.529411764705888,0,jaccard,False Negative
+domain name system,DNS,1,0,0.0,0,28.57142857142857,0,jaccard,False Negative
+hypertext transfer protocol,HTTP,1,0,0.0,0,25.806451612903224,0,jaccard,False Negative
+transport layer security,TLS,1,0,0.0,0,22.22222222222222,0,jaccard,False Negative
+transmission control protocol,TCP,1,0,0.0,0,18.75,0,jaccard,False Negative
+user datagram protocol,UDP,1,0,0.0,0,24.0,0,jaccard,False Negative
+representational state transfer,REST,1,0,0.0,0,22.857142857142854,0,jaccard,False Negative
+javascript object notation,JSON,1,0,0.0,0,26.66666666666667,0,jaccard,False Negative
+extensible markup language,XML,1,0,0.0,0,20.68965517241379,0,jaccard,False Negative
+asynchronous programming,async programming,1,0,0.3333333333333333,0,82.92682926829268,0,jaccard,False Negative
+microservice architecture,microservices architecture,1,0,0.3333333333333333,0,98.0392156862745,1,jaccard,False Negative
+automated software deployment,deployment automation,1,0,0.25,0,40.0,0,jaccard,False Negative
+application performance monitoring,APM,1,0,0.0,0,16.216216216216218,0,jaccard,False Negative
+end to end testing,E2E testing,1,0,0.25,0,68.96551724137932,0,jaccard,False Negative
+unit testing,component level testing,1,0,0.25,0,57.14285714285714,0,jaccard,False Negative
+natural language generation,NLG,1,0,0.0,0,19.999999999999996,0,jaccard,False Negative
+named entity recognition,NER,1,0,0.0,0,22.22222222222222,0,jaccard,False Negative
+optical character recognition,OCR,1,0,0.0,0,18.75,0,jaccard,False Negative
+automatic speech recognition,ASR,1,0,0.0,0,19.354838709677423,0,jaccard,False Negative
+text to speech,TTS,1,0,0.0,0,35.29411764705882,0,jaccard,False Negative
+speech to text,STT,1,0,0.0,0,35.29411764705882,0,jaccard,False Negative
+principal component analysis,PCA,1,0,0.0,0,19.354838709677423,0,jaccard,False Negative
+linear discriminant analysis,LDA,1,0,0.0,0,19.354838709677423,0,jaccard,False Negative
+support vector machine,SVM,1,0,0.0,0,24.0,0,jaccard,False Negative
+k nearest neighbors,KNN,1,0,0.0,0,27.27272727272727,0,jaccard,False Negative
+convolutional neural network,CNN,1,0,0.0,0,19.354838709677423,0,jaccard,False Negative
+recurrent neural network,RNN,1,0,0.0,0,22.22222222222222,0,jaccard,False Negative
+long short term memory,LSTM,1,0,0.0,0,30.76923076923077,0,jaccard,False Negative
+gated recurrent unit,GRU,1,0,0.0,0,26.086956521739136,0,jaccard,False Negative
+generative adversarial network,GAN,1,0,0.0,0,18.181818181818176,0,jaccard,False Negative
+reinforcement learning from human feedback,RLHF,1,0,0.0,0,17.391304347826086,0,jaccard,False Negative
+multi factor authentication,MFA,1,0,0.0,0,19.999999999999996,0,jaccard,False Negative
+single sign on,SSO,1,0,0.0,0,35.29411764705882,0,jaccard,False Negative
+user experience design,user interface design,0,0,0.5,1,74.4186046511628,0,jaccard,False Positive
+server side rendering,client side rendering,0,0,0.5,1,76.19047619047619,0,jaccard,False Positive
+role based access control,attribute based access control,0,0,0.6,1,83.63636363636364,0,jaccard,False Positive
+hypertext transfer protocol,file transfer protocol,0,0,0.5,1,77.55102040816327,0,jaccard,False Positive
+extensible markup language,hypertext markup language,0,0,0.5,1,74.50980392156863,0,jaccard,False Positive
+distributed version control,centralized version control,0,0,0.5,1,77.77777777777779,0,jaccard,False Positive
+automated software deployment,automated software testing,0,0,0.5,1,76.36363636363637,0,jaccard,False Positive
+application performance monitoring,application security monitoring,0,0,0.5,1,76.92307692307692,0,jaccard,False Positive
+natural language generation,natural language understanding,0,0,0.5,1,80.70175438596492,0,jaccard,False Positive
+text to speech,speech to text,0,0,1.0,1,42.85714285714286,0,jaccard,False Positive
+convolutional neural network,recurrent neural network,0,0,0.5,1,69.23076923076923,0,jaccard,False Positive
+static code analysis,dynamic code analysis,0,0,0.5,1,82.92682926829268,0,jaccard,False Positive
+continuous integration,CI,1,0,0.0,0,16.666666666666664,0,rapidfuzz,False Negative
+continuous delivery,CD,1,0,0.0,0,19.047619047619047,0,rapidfuzz,False Negative
+infrastructure as code,IaC,1,0,0.0,0,24.0,0,rapidfuzz,False Negative
+business intelligence,BI,1,0,0.0,0,17.391304347826086,0,rapidfuzz,False Negative
+extract transform load,ETL,1,0,0.0,0,24.0,0,rapidfuzz,False Negative
+extract load transform,ELT,1,0,0.0,0,24.0,0,rapidfuzz,False Negative
+user experience design,UX design,1,0,0.25,0,58.06451612903225,0,rapidfuzz,False Negative
+user interface design,UI design,1,0,0.25,0,60.0,0,rapidfuzz,False Negative
+single page application,SPA,1,0,0.0,0,23.076923076923073,0,rapidfuzz,False Negative
+server side rendering,SSR,1,0,0.0,0,25.0,0,rapidfuzz,False Negative
+static site generation,SSG,1,0,0.0,0,24.0,0,rapidfuzz,False Negative
+object relational mapping,ORM,1,0,0.0,0,21.42857142857143,0,rapidfuzz,False Negative
+create read update delete,CRUD,1,0,0.0,0,27.586206896551722,0,rapidfuzz,False Negative
+role based access control,RBAC,1,0,0.0,0,27.586206896551722,0,rapidfuzz,False Negative
+attribute based access control,ABAC,1,0,0.0,0,23.529411764705888,0,rapidfuzz,False Negative
+domain name system,DNS,1,0,0.0,0,28.57142857142857,0,rapidfuzz,False Negative
+hypertext transfer protocol,HTTP,1,0,0.0,0,25.806451612903224,0,rapidfuzz,False Negative
+transport layer security,TLS,1,0,0.0,0,22.22222222222222,0,rapidfuzz,False Negative
+transmission control protocol,TCP,1,0,0.0,0,18.75,0,rapidfuzz,False Negative
+user datagram protocol,UDP,1,0,0.0,0,24.0,0,rapidfuzz,False Negative
+representational state transfer,REST,1,0,0.0,0,22.857142857142854,0,rapidfuzz,False Negative
+javascript object notation,JSON,1,0,0.0,0,26.66666666666667,0,rapidfuzz,False Negative
+extensible markup language,XML,1,0,0.0,0,20.68965517241379,0,rapidfuzz,False Negative
+asynchronous programming,async programming,1,0,0.3333333333333333,0,82.92682926829268,0,rapidfuzz,False Negative
+event driven architecture,event based architecture,1,0,0.5,1,81.63265306122449,0,rapidfuzz,False Negative
+distributed version control,distributed source control,1,0,0.5,1,83.01886792452831,0,rapidfuzz,False Negative
+automated software deployment,deployment automation,1,0,0.25,0,40.0,0,rapidfuzz,False Negative
+application performance monitoring,APM,1,0,0.0,0,16.216216216216218,0,rapidfuzz,False Negative
+end to end testing,E2E testing,1,0,0.25,0,68.96551724137932,0,rapidfuzz,False Negative
+unit testing,component level testing,1,0,0.25,0,57.14285714285714,0,rapidfuzz,False Negative
+natural language generation,NLG,1,0,0.0,0,19.999999999999996,0,rapidfuzz,False Negative
+named entity recognition,NER,1,0,0.0,0,22.22222222222222,0,rapidfuzz,False Negative
+optical character recognition,OCR,1,0,0.0,0,18.75,0,rapidfuzz,False Negative
+automatic speech recognition,ASR,1,0,0.0,0,19.354838709677423,0,rapidfuzz,False Negative
+text to speech,TTS,1,0,0.0,0,35.29411764705882,0,rapidfuzz,False Negative
+speech to text,STT,1,0,0.0,0,35.29411764705882,0,rapidfuzz,False Negative
+principal component analysis,PCA,1,0,0.0,0,19.354838709677423,0,rapidfuzz,False Negative
+linear discriminant analysis,LDA,1,0,0.0,0,19.354838709677423,0,rapidfuzz,False Negative
+support vector machine,SVM,1,0,0.0,0,24.0,0,rapidfuzz,False Negative
+k nearest neighbors,KNN,1,0,0.0,0,27.27272727272727,0,rapidfuzz,False Negative
+convolutional neural network,CNN,1,0,0.0,0,19.354838709677423,0,rapidfuzz,False Negative
+recurrent neural network,RNN,1,0,0.0,0,22.22222222222222,0,rapidfuzz,False Negative
+long short term memory,LSTM,1,0,0.0,0,30.76923076923077,0,rapidfuzz,False Negative
+gated recurrent unit,GRU,1,0,0.0,0,26.086956521739136,0,rapidfuzz,False Negative
+generative adversarial network,GAN,1,0,0.0,0,18.181818181818176,0,rapidfuzz,False Negative
+reinforcement learning from human feedback,RLHF,1,0,0.0,0,17.391304347826086,0,rapidfuzz,False Negative
+multi factor authentication,MFA,1,0,0.0,0,19.999999999999996,0,rapidfuzz,False Negative
+single sign on,SSO,1,0,0.0,0,35.29411764705882,0,rapidfuzz,False Negative

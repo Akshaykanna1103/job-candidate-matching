@@ -1,0 +1,101 @@
+jd_skill,cv_skill,label,exact_prediction,jaccard_score,jaccard_prediction,rapidfuzz_score,rapidfuzz_prediction
+Python,python3,1,1,0.0,0,92.3076923076923,1
+JavaScript,JS,1,1,0.0,0,33.333333333333336,0
+TypeScript,TS,1,1,0.0,0,33.333333333333336,0
+Machine Learning,ML,1,1,0.0,0,22.22222222222222,0
+Deep Learning,DL,1,1,0.0,0,26.66666666666667,0
+Artificial Intelligence,AI,1,1,0.0,0,16.000000000000004,0
+Natural Language Processing,NLP,1,1,0.0,0,19.999999999999996,0
+Computer Vision,CV,1,1,0.0,0,23.529411764705888,0
+Scikit-learn,sklearn,1,1,0.0,0,73.6842105263158,0
+TensorFlow,TF,1,1,0.0,0,33.333333333333336,0
+PyTorch,torch,1,1,0.0,0,83.33333333333334,0
+OpenCV,open cv,1,1,0.0,0,92.3076923076923,1
+PostgreSQL,postgres,1,1,0.0,0,88.88888888888889,1
+MySQL,my sql,1,1,0.0,0,90.9090909090909,1
+MongoDB,mongo db,1,1,0.0,0,93.33333333333333,1
+Microsoft Excel,Excel,1,1,0.5,1,50.0,0
+Power BI,PowerBI,1,1,0.0,0,93.33333333333333,1
+Data Visualisation,Data Visualization,1,1,0.3333333333333333,0,94.44444444444444,1
+Data Analytics,Data Analysis,1,1,0.3333333333333333,0,88.88888888888889,1
+HTML5,HTML,1,1,0.0,0,88.88888888888889,1
+CSS3,CSS,1,1,0.0,0,85.71428571428572,1
+ReactJS,React,1,1,0.0,0,83.33333333333334,0
+React.js,React,1,1,0.0,0,76.92307692307692,0
+AngularJS,Angular,1,1,0.0,0,87.5,1
+VueJS,Vue.js,1,1,0.0,0,90.9090909090909,1
+NodeJS,Node.js,1,1,0.0,0,92.3076923076923,1
+ExpressJS,Express.js,1,1,0.0,0,94.73684210526316,1
+NextJS,Next.js,1,1,0.0,0,92.3076923076923,1
+Fast API,FastAPI,1,1,0.0,0,93.33333333333333,1
+RESTful API,REST API,1,1,0.3333333333333333,0,84.21052631578947,0
+Graph QL,GraphQL,1,1,0.0,0,93.33333333333333,1
+SpringBoot,Spring Boot,1,1,0.0,0,95.23809523809523,1
+Amazon Web Services,AWS,1,1,0.0,0,27.27272727272727,0
+Microsoft Azure,Azure,1,1,0.5,1,50.0,0
+Google Cloud,Google Cloud Platform,1,1,0.6666666666666666,1,72.72727272727273,0
+K8s,Kubernetes,1,1,0.0,0,30.76923076923077,0
+Apache Spark,Spark,1,1,0.5,1,58.82352941176471,0
+PySpark,Py Spark,1,1,0.0,0,93.33333333333333,1
+Apache Kafka,Kafka,1,1,0.5,1,58.82352941176471,0
+Apache Hadoop,Hadoop,1,1,0.5,1,63.1578947368421,0
+Large Language Model,LLM,1,1,0.0,0,26.086956521739136,0
+Large Language Models,LLMs,1,1,0.0,0,31.999999999999996,0
+Retrieval-Augmented Generation,RAG,1,1,0.0,0,18.181818181818176,0
+Vector Database,Vector DB,1,1,0.3333333333333333,0,75.0,0
+Object-Oriented Programming,OOP,1,1,0.0,0,19.999999999999996,0
+Data Structures and Algorithms,DSA,1,1,0.0,0,18.181818181818176,0
+Software Engineering,Software Development,1,1,0.3333333333333333,0,65.0,0
+Statistical Analysis,Statistics,1,1,0.0,0,66.66666666666667,0
+Core Java,Java,1,1,0.5,1,61.53846153846154,0
+Microsoft Excel,MS Excel,1,1,0.3333333333333333,0,69.56521739130434,0
+Python,Java,0,0,0.0,0,0.0,0
+JavaScript,Java,0,0,0.0,0,57.14285714285714,0
+TypeScript,JavaScript,0,0,0.0,0,60.0,0
+Machine Learning,Deep Learning,0,0,0.3333333333333333,0,68.96551724137932,0
+Artificial Intelligence,Machine Learning,0,0,0.0,0,41.02564102564102,0
+Natural Language Processing,Computer Vision,0,0,0.0,0,28.57142857142857,0
+Computer Vision,Neural Networks,0,0,0.0,0,26.66666666666667,0
+Scikit-learn,TensorFlow,0,0,0.0,0,27.27272727272727,0
+TensorFlow,PyTorch,0,0,0.0,0,35.29411764705882,0
+PostgreSQL,MySQL,0,0,0.0,0,40.0,0
+MySQL,MongoDB,0,0,0.0,0,16.666666666666664,0
+SQL,NoSQL,0,0,0.0,0,75.0,0
+Excel,Tableau,0,0,0.0,0,16.666666666666664,0
+Power BI,Tableau,0,0,0.0,0,13.33333333333333,0
+Data Science,Data Engineering,0,0,0.3333333333333333,0,57.14285714285714,0
+Data Analysis,Data Visualization,0,0,0.3333333333333333,0,51.61290322580645,0
+HTML,CSS,0,0,0.0,0,0.0,0
+React,Angular,0,0,0.0,0,16.666666666666664,0
+React,Vue.js,0,0,0.0,0,18.181818181818176,0
+Node.js,Django,0,0,0.0,0,30.76923076923077,0
+Express.js,FastAPI,0,0,0.0,0,11.764705882352944,0
+REST API,GraphQL,0,0,0.0,0,40.0,0
+Spring Boot,Django,0,0,0.0,0,35.29411764705882,0
+Flask,Django,0,0,0.0,0,18.181818181818176,0
+AWS,Azure,0,0,0.0,0,25.0,0
+Azure,Google Cloud Platform,0,0,0.0,0,15.384615384615385,0
+Docker,Kubernetes,0,0,0.0,0,37.5,0
+Jenkins,Docker,0,0,0.0,0,15.384615384615385,0
+Git,GitHub,0,0,0.0,0,66.66666666666667,0
+Linux,Windows,0,0,0.0,0,33.333333333333336,0
+Apache Spark,Apache Kafka,0,0,0.3333333333333333,0,75.0,0
+Hadoop,Spark,0,0,0.0,0,18.181818181818176,0
+Kafka,RabbitMQ,0,0,0.0,0,15.384615384615385,0
+LLM,NLP,0,0,0.0,0,33.333333333333336,0
+RAG,Fine Tuning,0,0,0.0,0,14.28571428571429,0
+LangChain,LlamaIndex,0,0,0.0,0,52.63157894736843,0
+FAISS,Pinecone,0,0,0.0,0,15.384615384615385,0
+Vector Database,Relational Database,0,0,0.3333333333333333,0,70.58823529411764,0
+OOP,Functional Programming,0,0,0.0,0,16.000000000000004,0
+DSA,Database Management,0,0,0.0,0,27.27272727272727,0
+Agile,Scrum,0,0,0.0,0,0.0,0
+Statistics,Probability,0,0,0.0,0,28.57142857142857,0
+C++,C#,0,0,0.0,0,40.0,0
+Ruby,Python,0,0,0.0,0,19.999999999999996,0
+PHP,Java,0,0,0.0,0,0.0,0
+Swift,Kotlin,0,0,0.0,0,18.181818181818176,0
+Redis,MongoDB,0,0,0.0,0,16.666666666666664,0
+Oracle Database,PostgreSQL,0,0,0.0,0,31.999999999999996,0
+Machine Learning,Data Analysis,0,0,0.0,0,34.48275862068966,0
+Neural Networks,Decision Trees,0,0,0.0,0,34.48275862068966,0

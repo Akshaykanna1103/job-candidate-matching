@@ -1,0 +1,70 @@
+{
+    "project": "Job-Candidate Matching Engine",
+    "component": "C1 - Data Preparation",
+    "random_seed": 42,
+    "corpus": {
+        "total_cv_documents": 300,
+        "total_jd_documents": 6,
+        "total_documents": 306,
+        "total_candidates": 300,
+        "total_job_families": 6
+    },
+    "job_family_distribution": {
+        "Data Science": 50,
+        "Data Analyst": 50,
+        "Machine Learning Engineer": 50,
+        "Software Developer": 50,
+        "Web Developer": 50,
+        "Business Analyst": 50
+    },
+    "vocabulary_statistics": {
+        "cv_total_tokens": 16856,
+        "jd_total_tokens": 1231,
+        "cv_vocabulary_size": 100,
+        "jd_vocabulary_size": 184,
+        "combined_vocabulary_size": 208
+    },
+    "jd_cv_pairs": {
+        "total_pairs": 1800,
+        "positive_pairs": 300,
+        "negative_pairs": 1500,
+        "positive_percentage": 16.67,
+        "negative_percentage": 83.33
+    },
+    "dataset_splits": {
+        "train": {
+            "total_pairs": 1260,
+            "unique_candidates": 210,
+            "positive_pairs": 210,
+            "negative_pairs": 1050,
+            "positive_percentage": 16.67,
+            "negative_percentage": 83.33
+        },
+        "validation": {
+            "total_pairs": 270,
+            "unique_candidates": 45,
+            "positive_pairs": 45,
+            "negative_pairs": 225,
+            "positive_percentage": 16.67,
+            "negative_percentage": 83.33
+        },
+        "test": {
+            "total_pairs": 270,
+            "unique_candidates": 45,
+            "positive_pairs": 45,
+            "negative_pairs": 225,
+            "positive_percentage": 16.67,
+            "negative_percentage": 83.33
+        }
+    },
+    "experimental_design": {
+        "split_strategy": "Candidate-level stratified split",
+        "train_percentage": 70,
+        "validation_percentage": 15,
+        "test_percentage": 15,
+        "random_seed": 42,
+        "labeling_strategy": "Positive if JD job family matches candidate job family; otherwise negative.",
+        "labeling_limitation": "Job-family labels are proxy labels, not actual recruiter judgements.",
+        "dataset_limitation": "Synthetic CVs and JDs use templated language and may not represent real-world recruitment data diversity."
+    }
+}

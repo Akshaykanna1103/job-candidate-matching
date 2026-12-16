@@ -1,0 +1,7 @@
+representation,algorithm,accuracy,precision,recall,macro_f1,training_time_seconds,best_config
+tfidf,SVM,1.0,1.0,1.0,1.0,0.021090125024784356,"{""learning_rate"": 0.001, ""lambda_param"": 0.001, ""epochs"": 100, ""batch_size"": 32, ""regularization"": ""l2""}"
+tfidf,Neural Network,1.0,1.0,1.0,1.0,0.11702412500744686,"{""hidden_size"": 8, ""learning_rate"": 0.001, ""epochs"": 200, ""batch_size"": 32, ""lambda_reg"": 0.001}"
+word2vec_mean,SVM,1.0,1.0,1.0,1.0,0.01152175001334399,"{""learning_rate"": 0.001, ""lambda_param"": 0.001, ""epochs"": 100, ""batch_size"": 32, ""regularization"": ""l2""}"
+word2vec_mean,Neural Network,1.0,1.0,1.0,1.0,0.03763924998929724,"{""hidden_size"": 8, ""learning_rate"": 0.01, ""epochs"": 100, ""batch_size"": 32, ""lambda_reg"": 0.001}"
+word2vec_tfidf_weighted,SVM,1.0,1.0,1.0,1.0,0.011963708006078377,"{""learning_rate"": 0.001, ""lambda_param"": 0.001, ""epochs"": 100, ""batch_size"": 32, ""regularization"": ""l2""}"
+word2vec_tfidf_weighted,Neural Network,1.0,1.0,1.0,1.0,0.03240762499626726,"{""hidden_size"": 8, ""learning_rate"": 0.01, ""epochs"": 100, ""batch_size"": 32, ""lambda_reg"": 0.001}"

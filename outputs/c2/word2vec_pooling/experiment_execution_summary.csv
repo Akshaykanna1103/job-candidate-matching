@@ -1,0 +1,9 @@
+experiment,execution_time_seconds
+cbow_dim100_window5,0.722
+cbow_dim100_window10,0.6954
+cbow_dim200_window5,0.6972
+cbow_dim200_window10,0.721
+skipgram_dim100_window5,0.7397
+skipgram_dim100_window10,0.7848
+skipgram_dim200_window5,0.6902
+skipgram_dim200_window10,0.7099

@@ -1,0 +1,30 @@
+
+========== Scratch SVM L2 ==========
+              precision    recall  f1-score   support
+
+Not Relevant       1.00      1.00      1.00       225
+    Relevant       1.00      1.00      1.00        45
+
+    accuracy                           1.00       270
+   macro avg       1.00      1.00      1.00       270
+weighted avg       1.00      1.00      1.00       270
+
+========== Scratch SVM L1 ==========
+              precision    recall  f1-score   support
+
+Not Relevant       1.00      1.00      1.00       225
+    Relevant       1.00      1.00      1.00        45
+
+    accuracy                           1.00       270
+   macro avg       1.00      1.00      1.00       270
+weighted avg       1.00      1.00      1.00       270
+
+========== Sklearn LinearSVC ==========
+              precision    recall  f1-score   support
+
+Not Relevant       1.00      1.00      1.00       225
+    Relevant       1.00      1.00      1.00        45
+
+    accuracy                           1.00       270
+   macro avg       1.00      1.00      1.00       270
+weighted avg       1.00      1.00      1.00       270

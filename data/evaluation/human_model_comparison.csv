@@ -1,0 +1,55 @@
+candidate_id,jd_id,skills_relevance,experience_relevance,project_relevance,overall_relevance,reviewer_notes,word2vec_fused_score,rank
+CAND_0012,JD_001,4,1,1,3,Strong data science skills; limited experience evidence,0.909414664590217,1
+CAND_0067,JD_001,2,1,1,2,Partial skills match; limited experience evidence,0.6164265257934639,9
+CAND_0132,JD_001,3,1,2,3,Strong ML engineering skills; partial JD alignment,0.5012629081128693,17
+CAND_0142,JD_001,3,1,2,3,Strong ML engineering stack; partial data science alignment,0.40906847350250536,27
+CAND_0169,JD_001,1,1,1,1,General software engineering skills; limited data science alignment,0.3265435662704685,36
+CAND_0223,JD_001,0,1,1,0,Web development profile; no direct data science skill evidence,0.0006104026103131507,44
+CAND_0233,JD_001,0,1,1,0,Backend web development profile; no direct data science skill evidence,0.026884340979566164,40
+CAND_0248,JD_001,0,1,1,0,Full stack web development profile; no direct data science skill evidence,0.008040428304789208,43
+CAND_0289,JD_001,2,1,1,2,Data visualization and SQL alignment; limited ML evidence,0.472293283303037,20
+CAND_0008,JD_002,3,1,1,3,Strong analytical and ML skills with relevant data analysis tools,0.4720207465186951,20
+CAND_0034,JD_002,3,1,1,3,Strong Python SQL statistics and ML alignment,0.39632341635648194,22
+CAND_0056,JD_002,4,1,1,4,Strong ETL reporting data cleaning and visualization alignment,0.8152214461053541,6
+CAND_0057,JD_002,4,1,1,4,Strong data analyst skill alignment,0.9084751385939487,2
+CAND_0070,JD_002,4,1,1,4,Strong reporting Power BI ETL and analytics alignment,0.8667496321258196,4
+CAND_0132,JD_002,1,1,1,1,ML engineering profile with limited data analyst alignment,0.09447494033602558,34
+CAND_0248,JD_002,0,1,1,0,Full stack development profile with limited data analyst alignment,0.058208614579769925,37
+CAND_0279,JD_002,3,1,1,3,Good Power BI Excel and business analysis alignment,0.787737348361363,10
+CAND_0294,JD_002,2,1,1,2,Business analysis and stakeholder management alignment,0.6275402595375106,14
+CAND_0049,JD_003,3,1,1,3,Relevant ML and data science skills; limited deployment evidence,0.5010227159107237,15
+CAND_0067,JD_003,1,1,1,1,Python and statistics present; limited ML engineering alignment,0.17293683279466415,27
+CAND_0070,JD_003,1,1,1,1,Analytics profile with limited ML engineering skills,0.11094368068067859,32
+CAND_0085,JD_003,0,1,1,0,Reporting and ETL profile; no direct ML engineering evidence,0.05358968033726733,37
+CAND_0113,JD_003,4,1,2,4,Strong ML deployment MLOps and API skill alignment,0.8671828930041013,6
+CAND_0120,JD_003,4,1,2,4,Strong ML and MLOps alignment with REST API skills,0.8660736309916004,7
+CAND_0223,JD_003,0,1,1,0,Web development profile; limited ML engineering alignment,0.12990818199322113,30
+CAND_0265,JD_003,0,1,1,0,Business analysis profile; limited ML engineering alignment,0.05244879336988804,38
+CAND_0286,JD_003,0,1,1,0,Business analysis profile; limited ML engineering alignment,0.022501107624121008,43
+CAND_0034,JD_004,1,1,1,1,Python and SQL present; limited software development alignment,0.11010326356830605,39
+CAND_0120,JD_004,2,1,1,2,Python and REST API skills; limited core software engineering evidence,0.2672290694902546,12
+CAND_0132,JD_004,2,1,1,2,Python REST API and deployment skills; missing several core requirements,0.21330746590359728,17
+CAND_0151,JD_004,4,1,2,4,Strong Java C data structures and algorithm alignment,0.7805072829475758,8
+CAND_0231,JD_004,1,1,1,1,Frontend development skills; limited backend and core requirements evidence,0.10665393660890425,41
+CAND_0240,JD_004,2,1,1,2,Full stack web development and REST API alignment,0.11784762744514862,36
+CAND_0248,JD_004,2,1,1,2,Full stack development skills; partial JD alignment,0.042871228175684166,45
+CAND_0271,JD_004,1,1,1,1,Business analysis profile; limited software development alignment,0.2077754590206508,19
+CAND_0279,JD_004,0,1,1,0,Business analysis profile; no direct software development evidence,0.1860032230060359,24
+CAND_0094,JD_005,0,1,1,0,Data analytics profile with limited web development alignment,0.14506376442209534,35
+CAND_0129,JD_005,1,1,1,1,ML engineering profile with REST API and Docker skills,0.2622872983178195,23
+CAND_0132,JD_005,2,1,1,2,REST API and deployment skills with limited frontend evidence,0.20546176155804538,30
+CAND_0153,JD_005,2,1,1,2,REST API SQL and Git skills; limited web stack alignment,0.37592584473492097,8
+CAND_0169,JD_005,1,1,1,1,General software engineering skills; limited web framework evidence,0.2693231628002128,20
+CAND_0176,JD_005,1,1,1,1,Java and general software engineering profile,0.3127118878069356,13
+CAND_0196,JD_005,1,1,1,1,Java and general software engineering profile,0.33007714953031403,11
+CAND_0233,JD_005,4,1,2,4,Strong Node.js Express.js MySQL and REST API alignment,0.8239875170675262,7
+CAND_0294,JD_005,0,1,1,0,Business analysis profile with no direct web development evidence,0.27809983831229973,17
+CAND_0034,JD_006,1,1,1,1,Technical ML profile with limited business analysis alignment,0.24691692179439628,26
+CAND_0067,JD_006,2,1,1,2,SQL Python statistics and reporting alignment,0.5697962667316402,13
+CAND_0070,JD_006,3,1,1,3,Good reporting Power BI and data visualization alignment,0.709235640982069,12
+CAND_0085,JD_006,2,1,1,2,Reporting SQL data cleaning and ETL alignment,0.568330091124056,14
+CAND_0094,JD_006,3,1,1,3,Strong data reporting and analytics tool alignment,0.7418071047696877,9
+CAND_0169,JD_006,1,1,1,1,Software engineering profile with limited business analysis alignment,0.2414201244780481,27
+CAND_0196,JD_006,1,1,1,1,Software engineering profile with limited business analysis alignment,0.26260685018992513,23
+CAND_0223,JD_006,0,1,1,0,Full stack development profile with limited business analysis alignment,0.12713964815819917,34
+CAND_0235,JD_006,0,1,1,0,Web development profile with limited business analysis alignment,0.13320761394658623,33

@@ -1,0 +1,17 @@
+{
+    "selected_word2vec": "cbow_dim100_window10_mean",
+    "selected_semantic_weight": 0.7,
+    "selected_skill_weight": 0.30000000000000004,
+    "fusion_formula": "semantic_weight * normalized_semantic_score + skill_weight * skill_match_score",
+    "semantic_normalization": "Per-JD min-max normalization",
+    "word2vec_selection_split": "validation",
+    "fusion_tuning_split": "validation",
+    "final_evaluation_split": "test",
+    "ranking_metrics": [
+        "Precision@5",
+        "Recall@5",
+        "MAP",
+        "NDCG@10",
+        "MRR"
+    ]
+}

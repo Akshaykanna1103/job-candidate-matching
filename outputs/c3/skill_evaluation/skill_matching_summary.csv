@@ -1,0 +1,4 @@
+method,accuracy,precision,recall,f1_score,true_negative,false_positive,false_negative,true_positive
+exact_canonical,1.0,1.0,1.0,1.0,50,0,0,50
+jaccard,0.57,1.0,0.14,0.24561403508771928,50,0,43,7
+rapidfuzz,0.69,1.0,0.38,0.5507246376811594,50,0,31,19

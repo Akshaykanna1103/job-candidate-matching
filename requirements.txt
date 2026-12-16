@@ -1,0 +1,15 @@
+
+cat > requirements.txt <<'EOF'
+numpy
+pandas
+scikit-learn
+gensim
+nltk
+matplotlib
+seaborn
+scipy
+joblib
+rapidfuzz
+jupyter
+ipykernel
+EOF

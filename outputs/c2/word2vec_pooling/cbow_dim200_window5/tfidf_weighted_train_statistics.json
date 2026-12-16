@@ -1,0 +1,1737 @@
+{
+    "experiment": "cbow_dim200_window5",
+    "pooling_method": "tfidf_weighted",
+    "split": "train",
+    "cv_documents": [
+        {
+            "document_id": "CAND_0001",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0002",
+            "total_tokens": 51,
+            "known_tokens": 51,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0003",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0004",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0006",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0010",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0011",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0013",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0014",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0015",
+            "total_tokens": 60,
+            "known_tokens": 60,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0016",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0018",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0019",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0020",
+            "total_tokens": 52,
+            "known_tokens": 52,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0021",
+            "total_tokens": 51,
+            "known_tokens": 51,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0022",
+            "total_tokens": 51,
+            "known_tokens": 51,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0023",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0024",
+            "total_tokens": 63,
+            "known_tokens": 63,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0025",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0026",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0027",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0029",
+            "total_tokens": 61,
+            "known_tokens": 61,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0030",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0031",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0032",
+            "total_tokens": 61,
+            "known_tokens": 61,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0036",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0037",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0038",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0040",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0043",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0044",
+            "total_tokens": 61,
+            "known_tokens": 61,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0045",
+            "total_tokens": 60,
+            "known_tokens": 60,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0046",
+            "total_tokens": 62,
+            "known_tokens": 62,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0047",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0050",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0051",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0053",
+            "total_tokens": 52,
+            "known_tokens": 52,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0055",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0060",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0061",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0062",
+            "total_tokens": 51,
+            "known_tokens": 51,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0063",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0065",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0066",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0068",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0069",
+            "total_tokens": 48,
+            "known_tokens": 48,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0071",
+            "total_tokens": 52,
+            "known_tokens": 52,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0072",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0073",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0074",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0075",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0077",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0079",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0080",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0081",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0082",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0083",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0084",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0087",
+            "total_tokens": 51,
+            "known_tokens": 51,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0088",
+            "total_tokens": 61,
+            "known_tokens": 61,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0089",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0090",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0091",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0092",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0093",
+            "total_tokens": 51,
+            "known_tokens": 51,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0095",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0096",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0097",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0099",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0100",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0101",
+            "total_tokens": 60,
+            "known_tokens": 60,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0103",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0104",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0105",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0108",
+            "total_tokens": 60,
+            "known_tokens": 60,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0109",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0110",
+            "total_tokens": 64,
+            "known_tokens": 64,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0111",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0112",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0114",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0116",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0117",
+            "total_tokens": 51,
+            "known_tokens": 51,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0118",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0119",
+            "total_tokens": 60,
+            "known_tokens": 60,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0121",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0123",
+            "total_tokens": 62,
+            "known_tokens": 62,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0124",
+            "total_tokens": 61,
+            "known_tokens": 61,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0125",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0126",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0127",
+            "total_tokens": 60,
+            "known_tokens": 60,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0131",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0133",
+            "total_tokens": 60,
+            "known_tokens": 60,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0134",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0135",
+            "total_tokens": 63,
+            "known_tokens": 63,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0137",
+            "total_tokens": 62,
+            "known_tokens": 62,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0138",
+            "total_tokens": 60,
+            "known_tokens": 60,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0140",
+            "total_tokens": 61,
+            "known_tokens": 61,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0141",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0144",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0145",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0146",
+            "total_tokens": 60,
+            "known_tokens": 60,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0147",
+            "total_tokens": 52,
+            "known_tokens": 52,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0148",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0149",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0150",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0154",
+            "total_tokens": 47,
+            "known_tokens": 47,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0155",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0156",
+            "total_tokens": 50,
+            "known_tokens": 50,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0157",
+            "total_tokens": 50,
+            "known_tokens": 50,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0158",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0159",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0160",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0161",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0162",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0163",
+            "total_tokens": 52,
+            "known_tokens": 52,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0164",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0165",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0166",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0168",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0170",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0171",
+            "total_tokens": 51,
+            "known_tokens": 51,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0172",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0174",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0175",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0177",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0179",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0180",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0181",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0184",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0185",
+            "total_tokens": 52,
+            "known_tokens": 52,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0186",
+            "total_tokens": 51,
+            "known_tokens": 51,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0188",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0189",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0190",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0191",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0192",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0193",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0194",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0197",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0199",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0202",
+            "total_tokens": 48,
+            "known_tokens": 48,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0203",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0204",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0205",
+            "total_tokens": 51,
+            "known_tokens": 51,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0206",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0208",
+            "total_tokens": 51,
+            "known_tokens": 51,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0209",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0210",
+            "total_tokens": 49,
+            "known_tokens": 49,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0212",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0213",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0214",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0215",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0216",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0217",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0219",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0220",
+            "total_tokens": 45,
+            "known_tokens": 45,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0221",
+            "total_tokens": 52,
+            "known_tokens": 52,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0222",
+            "total_tokens": 51,
+            "known_tokens": 51,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0224",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0226",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0227",
+            "total_tokens": 60,
+            "known_tokens": 60,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0229",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0232",
+            "total_tokens": 52,
+            "known_tokens": 52,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0234",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0236",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0237",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0238",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0242",
+            "total_tokens": 51,
+            "known_tokens": 51,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0243",
+            "total_tokens": 52,
+            "known_tokens": 52,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0244",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0245",
+            "total_tokens": 60,
+            "known_tokens": 60,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0246",
+            "total_tokens": 49,
+            "known_tokens": 49,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0247",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0249",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0250",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0251",
+            "total_tokens": 53,
+            "known_tokens": 53,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0252",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0254",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0255",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0256",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0257",
+            "total_tokens": 65,
+            "known_tokens": 65,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0259",
+            "total_tokens": 60,
+            "known_tokens": 60,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0260",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0262",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0263",
+            "total_tokens": 61,
+            "known_tokens": 61,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0264",
+            "total_tokens": 61,
+            "known_tokens": 61,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0266",
+            "total_tokens": 64,
+            "known_tokens": 64,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0267",
+            "total_tokens": 63,
+            "known_tokens": 63,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0268",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0270",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0272",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0275",
+            "total_tokens": 62,
+            "known_tokens": 62,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0276",
+            "total_tokens": 57,
+            "known_tokens": 57,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0277",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0278",
+            "total_tokens": 59,
+            "known_tokens": 59,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0280",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0281",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0282",
+            "total_tokens": 62,
+            "known_tokens": 62,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0283",
+            "total_tokens": 61,
+            "known_tokens": 61,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0284",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0285",
+            "total_tokens": 64,
+            "known_tokens": 64,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0287",
+            "total_tokens": 62,
+            "known_tokens": 62,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0288",
+            "total_tokens": 58,
+            "known_tokens": 58,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0290",
+            "total_tokens": 63,
+            "known_tokens": 63,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0292",
+            "total_tokens": 60,
+            "known_tokens": 60,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0295",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0296",
+            "total_tokens": 55,
+            "known_tokens": 55,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0297",
+            "total_tokens": 56,
+            "known_tokens": 56,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0298",
+            "total_tokens": 54,
+            "known_tokens": 54,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "CAND_0299",
+            "total_tokens": 50,
+            "known_tokens": 50,
+            "oov_tokens": 0,
+            "oov_rate": 0.0,
+            "zero_vector": 0
+        }
+    ],
+    "jd_documents": [
+        {
+            "document_id": "JD_001",
+            "total_tokens": 205,
+            "known_tokens": 57,
+            "oov_tokens": 148,
+            "oov_rate": 0.7219512195121951,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "JD_002",
+            "total_tokens": 204,
+            "known_tokens": 55,
+            "oov_tokens": 149,
+            "oov_rate": 0.7303921568627451,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "JD_003",
+            "total_tokens": 207,
+            "known_tokens": 58,
+            "oov_tokens": 149,
+            "oov_rate": 0.7198067632850241,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "JD_004",
+            "total_tokens": 204,
+            "known_tokens": 55,
+            "oov_tokens": 149,
+            "oov_rate": 0.7303921568627451,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "JD_005",
+            "total_tokens": 204,
+            "known_tokens": 55,
+            "oov_tokens": 149,
+            "oov_rate": 0.7303921568627451,
+            "zero_vector": 0
+        },
+        {
+            "document_id": "JD_006",
+            "total_tokens": 207,
+            "known_tokens": 58,
+            "oov_tokens": 149,
+            "oov_rate": 0.7198067632850241,
+            "zero_vector": 0
+        }
+    ]
+}

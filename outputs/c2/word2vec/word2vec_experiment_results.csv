@@ -1,0 +1,9 @@
+model,model_type,vector_size,window_size,epochs,vocabulary_size,training_documents,total_words,model_path
+cbow_dim100_window5,CBOW,100,5,30,208,216,13048,/Users/akshaykanna/job_candidate_matching/outputs/models/c2/word2vec/cbow_dim100_window5.model
+skipgram_dim100_window5,Skip-gram,100,5,30,208,216,13048,/Users/akshaykanna/job_candidate_matching/outputs/models/c2/word2vec/skipgram_dim100_window5.model
+cbow_dim100_window10,CBOW,100,10,30,208,216,13048,/Users/akshaykanna/job_candidate_matching/outputs/models/c2/word2vec/cbow_dim100_window10.model
+skipgram_dim100_window10,Skip-gram,100,10,30,208,216,13048,/Users/akshaykanna/job_candidate_matching/outputs/models/c2/word2vec/skipgram_dim100_window10.model
+cbow_dim200_window5,CBOW,200,5,30,208,216,13048,/Users/akshaykanna/job_candidate_matching/outputs/models/c2/word2vec/cbow_dim200_window5.model
+skipgram_dim200_window5,Skip-gram,200,5,30,208,216,13048,/Users/akshaykanna/job_candidate_matching/outputs/models/c2/word2vec/skipgram_dim200_window5.model
+cbow_dim200_window10,CBOW,200,10,30,208,216,13048,/Users/akshaykanna/job_candidate_matching/outputs/models/c2/word2vec/cbow_dim200_window10.model
+skipgram_dim200_window10,Skip-gram,200,10,30,208,216,13048,/Users/akshaykanna/job_candidate_matching/outputs/models/c2/word2vec/skipgram_dim200_window10.model

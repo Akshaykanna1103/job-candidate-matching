@@ -1,0 +1,9 @@
+experiment,architecture,sg,vector_size,window,epochs,vocabulary_size,training_time_seconds,model_path
+cbow_dim100_window5,cbow,0,100,5,30,100,0.1423,outputs/models/c2/word2vec/cbow_dim100_window5.model
+cbow_dim100_window10,cbow,0,100,10,30,100,0.1294,outputs/models/c2/word2vec/cbow_dim100_window10.model
+cbow_dim200_window5,cbow,0,200,5,30,100,0.1532,outputs/models/c2/word2vec/cbow_dim200_window5.model
+cbow_dim200_window10,cbow,0,200,10,30,100,0.1758,outputs/models/c2/word2vec/cbow_dim200_window10.model
+skipgram_dim100_window5,skipgram,1,100,5,30,100,0.331,outputs/models/c2/word2vec/skipgram_dim100_window5.model
+skipgram_dim100_window10,skipgram,1,100,10,30,100,0.5294,outputs/models/c2/word2vec/skipgram_dim100_window10.model
+skipgram_dim200_window5,skipgram,1,200,5,30,100,0.4621,outputs/models/c2/word2vec/skipgram_dim200_window5.model
+skipgram_dim200_window10,skipgram,1,200,10,30,100,0.7464,outputs/models/c2/word2vec/skipgram_dim200_window10.model

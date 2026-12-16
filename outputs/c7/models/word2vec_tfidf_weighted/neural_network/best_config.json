@@ -1,0 +1,13 @@
+{
+    "representation": "word2vec_tfidf_weighted",
+    "algorithm": "Feed-forward neural network from scratch",
+    "best_config": {
+        "hidden_size": 8,
+        "learning_rate": 0.01,
+        "epochs": 100,
+        "batch_size": 32,
+        "lambda_reg": 0.001
+    },
+    "validation_macro_f1": 1.0,
+    "training_time_seconds": 0.03240762499626726
+}

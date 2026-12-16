@@ -1,0 +1,26 @@
+{
+    "train": {
+        "total_records": 276,
+        "unique_feedback_texts": 240,
+        "positive_samples": 133,
+        "negative_samples": 143,
+        "average_tokens": 18.28
+    },
+    "validation": {
+        "total_records": 60,
+        "unique_feedback_texts": 51,
+        "positive_samples": 32,
+        "negative_samples": 28,
+        "average_tokens": 18.57
+    },
+    "test": {
+        "total_records": 64,
+        "unique_feedback_texts": 52,
+        "positive_samples": 35,
+        "negative_samples": 29,
+        "average_tokens": 18.11
+    },
+    "total_records": 400,
+    "total_unique_texts": 343,
+    "random_state": 42
+}

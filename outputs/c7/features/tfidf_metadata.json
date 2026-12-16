@@ -1,0 +1,9 @@
+{
+    "representation": "TF-IDF",
+    "vocabulary_size": 574,
+    "ngram_range": [
+        1,
+        2
+    ],
+    "fit_on": "training data only"
+}

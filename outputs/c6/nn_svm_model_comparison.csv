@@ -1,0 +1,4 @@
+model,accuracy,precision_macro,recall_macro,macro_f1,training_time_seconds,feature_scaling
+Scratch SVM L2,1.0,1.0,1.0,1.0,0.06760166701860726,StandardScaler
+Neural Network Scaled,1.0,1.0,1.0,1.0,0.09295462499721907,StandardScaler
+Neural Network Unscaled,0.9407407407407408,0.8933333333333333,0.8933333333333333,0.8933333333333333,0.09466416700161062,No scaling

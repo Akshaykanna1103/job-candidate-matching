@@ -1,0 +1,16 @@
+We are looking for an AI and Machine Learning Engineer.
+
+The candidate should have strong Python programming skills,
+experience with machine learning, deep learning, NLP and
+data science. Knowledge of NumPy, Pandas, scikit-learn,
+TensorFlow and PyTorch is preferred.
+
+The role involves developing predictive models, processing
+datasets, feature engineering, model evaluation and deploying
+machine learning applications.
+
+Experience with SQL, REST APIs, Docker, Git and cloud platforms
+such as AWS or Azure is beneficial.
+
+Candidates should understand statistics, data analysis,
+model optimisation and software engineering principles.

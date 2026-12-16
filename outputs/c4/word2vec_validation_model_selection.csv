@@ -1,0 +1,17 @@
+configuration,precision_at_5,recall_at_5,map,ndcg_at_10,mrr
+cbow_dim100_window10_mean,1.0,0.6696428571428572,1.0,1.0,1.0
+cbow_dim100_window10_tfidf_weighted,1.0,0.6696428571428572,1.0,1.0,1.0
+cbow_dim100_window5_mean,1.0,0.6696428571428572,1.0,1.0,1.0
+cbow_dim100_window5_tfidf_weighted,1.0,0.6696428571428572,1.0,1.0,1.0
+cbow_dim200_window10_mean,1.0,0.6696428571428572,1.0,1.0,1.0
+cbow_dim200_window10_tfidf_weighted,1.0,0.6696428571428572,1.0,1.0,1.0
+cbow_dim200_window5_mean,1.0,0.6696428571428572,1.0,1.0,1.0
+cbow_dim200_window5_tfidf_weighted,1.0,0.6696428571428572,1.0,1.0,1.0
+skipgram_dim100_window10_mean,1.0,0.6696428571428572,1.0,1.0,1.0
+skipgram_dim100_window10_tfidf_weighted,1.0,0.6696428571428572,1.0,1.0,1.0
+skipgram_dim100_window5_mean,1.0,0.6696428571428572,1.0,1.0,1.0
+skipgram_dim100_window5_tfidf_weighted,1.0,0.6696428571428572,1.0,1.0,1.0
+skipgram_dim200_window10_mean,1.0,0.6696428571428572,1.0,1.0,1.0
+skipgram_dim200_window10_tfidf_weighted,1.0,0.6696428571428572,1.0,1.0,1.0
+skipgram_dim200_window5_mean,1.0,0.6696428571428572,1.0,1.0,1.0
+skipgram_dim200_window5_tfidf_weighted,1.0,0.6696428571428572,1.0,1.0,1.0

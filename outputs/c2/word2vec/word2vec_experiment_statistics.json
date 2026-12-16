@@ -1,0 +1,96 @@
+{
+    "random_seed": 42,
+    "training_documents": 210,
+    "total_training_tokens": 11817,
+    "configurations": 8,
+    "experiments": [
+        {
+            "experiment": "cbow_dim100_window5",
+            "architecture": "cbow",
+            "sg": 0,
+            "vector_size": 100,
+            "window": 5,
+            "epochs": 30,
+            "vocabulary_size": 100,
+            "training_time_seconds": 0.1423,
+            "model_path": "outputs/models/c2/word2vec/cbow_dim100_window5.model"
+        },
+        {
+            "experiment": "cbow_dim100_window10",
+            "architecture": "cbow",
+            "sg": 0,
+            "vector_size": 100,
+            "window": 10,
+            "epochs": 30,
+            "vocabulary_size": 100,
+            "training_time_seconds": 0.1294,
+            "model_path": "outputs/models/c2/word2vec/cbow_dim100_window10.model"
+        },
+        {
+            "experiment": "cbow_dim200_window5",
+            "architecture": "cbow",
+            "sg": 0,
+            "vector_size": 200,
+            "window": 5,
+            "epochs": 30,
+            "vocabulary_size": 100,
+            "training_time_seconds": 0.1532,
+            "model_path": "outputs/models/c2/word2vec/cbow_dim200_window5.model"
+        },
+        {
+            "experiment": "cbow_dim200_window10",
+            "architecture": "cbow",
+            "sg": 0,
+            "vector_size": 200,
+            "window": 10,
+            "epochs": 30,
+            "vocabulary_size": 100,
+            "training_time_seconds": 0.1758,
+            "model_path": "outputs/models/c2/word2vec/cbow_dim200_window10.model"
+        },
+        {
+            "experiment": "skipgram_dim100_window5",
+            "architecture": "skipgram",
+            "sg": 1,
+            "vector_size": 100,
+            "window": 5,
+            "epochs": 30,
+            "vocabulary_size": 100,
+            "training_time_seconds": 0.331,
+            "model_path": "outputs/models/c2/word2vec/skipgram_dim100_window5.model"
+        },
+        {
+            "experiment": "skipgram_dim100_window10",
+            "architecture": "skipgram",
+            "sg": 1,
+            "vector_size": 100,
+            "window": 10,
+            "epochs": 30,
+            "vocabulary_size": 100,
+            "training_time_seconds": 0.5294,
+            "model_path": "outputs/models/c2/word2vec/skipgram_dim100_window10.model"
+        },
+        {
+            "experiment": "skipgram_dim200_window5",
+            "architecture": "skipgram",
+            "sg": 1,
+            "vector_size": 200,
+            "window": 5,
+            "epochs": 30,
+            "vocabulary_size": 100,
+            "training_time_seconds": 0.4621,
+            "model_path": "outputs/models/c2/word2vec/skipgram_dim200_window5.model"
+        },
+        {
+            "experiment": "skipgram_dim200_window10",
+            "architecture": "skipgram",
+            "sg": 1,
+            "vector_size": 200,
+            "window": 10,
+            "epochs": 30,
+            "vocabulary_size": 100,
+            "training_time_seconds": 0.7464,
+            "model_path": "outputs/models/c2/word2vec/skipgram_dim200_window10.model"
+        }
+    ]
+}

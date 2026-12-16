@@ -1,0 +1,9 @@
+{
+    "selected_configuration": "cbow_dim100_window10_mean",
+    "selection_split": "validation",
+    "selection_criteria": [
+        "ndcg_at_10",
+        "map",
+        "recall_at_5"
+    ]
+}

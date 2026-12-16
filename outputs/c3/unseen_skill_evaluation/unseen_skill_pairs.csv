@@ -1,0 +1,101 @@
+jd_skill,cv_skill,label,exact_prediction,jaccard_score,jaccard_prediction,rapidfuzz_score,rapidfuzz_prediction
+continuous integration,CI,1,0,0.0,0,16.666666666666664,0
+continuous delivery,CD,1,0,0.0,0,19.047619047619047,0
+infrastructure as code,IaC,1,0,0.0,0,24.0,0
+business intelligence,BI,1,0,0.0,0,17.391304347826086,0
+extract transform load,ETL,1,0,0.0,0,24.0,0
+extract load transform,ELT,1,0,0.0,0,24.0,0
+user experience design,UX design,1,0,0.25,0,58.06451612903225,0
+user interface design,UI design,1,0,0.25,0,60.0,0
+single page application,SPA,1,0,0.0,0,23.076923076923073,0
+server side rendering,SSR,1,0,0.0,0,25.0,0
+static site generation,SSG,1,0,0.0,0,24.0,0
+object relational mapping,ORM,1,0,0.0,0,21.42857142857143,0
+create read update delete,CRUD,1,0,0.0,0,27.586206896551722,0
+role based access control,RBAC,1,0,0.0,0,27.586206896551722,0
+attribute based access control,ABAC,1,0,0.0,0,23.529411764705888,0
+domain name system,DNS,1,0,0.0,0,28.57142857142857,0
+hypertext transfer protocol,HTTP,1,0,0.0,0,25.806451612903224,0
+transport layer security,TLS,1,0,0.0,0,22.22222222222222,0
+transmission control protocol,TCP,1,0,0.0,0,18.75,0
+user datagram protocol,UDP,1,0,0.0,0,24.0,0
+representational state transfer,REST,1,0,0.0,0,22.857142857142854,0
+javascript object notation,JSON,1,0,0.0,0,26.66666666666667,0
+extensible markup language,XML,1,0,0.0,0,20.68965517241379,0
+asynchronous programming,async programming,1,0,0.3333333333333333,0,82.92682926829268,0
+event driven architecture,event based architecture,1,0,0.5,1,81.63265306122449,0
+microservice architecture,microservices architecture,1,0,0.3333333333333333,0,98.0392156862745,1
+distributed version control,distributed source control,1,0,0.5,1,83.01886792452831,0
+automated software deployment,deployment automation,1,0,0.25,0,40.0,0
+application performance monitoring,APM,1,0,0.0,0,16.216216216216218,0
+end to end testing,E2E testing,1,0,0.25,0,68.96551724137932,0
+unit testing,component level testing,1,0,0.25,0,57.14285714285714,0
+acceptance testing,user acceptance testing,1,0,0.6666666666666666,1,87.8048780487805,1
+natural language generation,NLG,1,0,0.0,0,19.999999999999996,0
+named entity recognition,NER,1,0,0.0,0,22.22222222222222,0
+optical character recognition,OCR,1,0,0.0,0,18.75,0
+automatic speech recognition,ASR,1,0,0.0,0,19.354838709677423,0
+text to speech,TTS,1,0,0.0,0,35.29411764705882,0
+speech to text,STT,1,0,0.0,0,35.29411764705882,0
+principal component analysis,PCA,1,0,0.0,0,19.354838709677423,0
+linear discriminant analysis,LDA,1,0,0.0,0,19.354838709677423,0
+support vector machine,SVM,1,0,0.0,0,24.0,0
+k nearest neighbors,KNN,1,0,0.0,0,27.27272727272727,0
+convolutional neural network,CNN,1,0,0.0,0,19.354838709677423,0
+recurrent neural network,RNN,1,0,0.0,0,22.22222222222222,0
+long short term memory,LSTM,1,0,0.0,0,30.76923076923077,0
+gated recurrent unit,GRU,1,0,0.0,0,26.086956521739136,0
+generative adversarial network,GAN,1,0,0.0,0,18.181818181818176,0
+reinforcement learning from human feedback,RLHF,1,0,0.0,0,17.391304347826086,0
+multi factor authentication,MFA,1,0,0.0,0,19.999999999999996,0
+single sign on,SSO,1,0,0.0,0,35.29411764705882,0
+continuous integration,continuous monitoring,0,0,0.3333333333333333,0,74.4186046511628,0
+continuous delivery,continuous deployment,0,0,0.3333333333333333,0,75.0,0
+infrastructure as code,configuration management,0,0,0.0,0,34.78260869565217,0
+business intelligence,business analytics,0,0,0.3333333333333333,0,66.66666666666667,0
+extract transform load,data ingestion,0,0,0.0,0,33.333333333333336,0
+user experience design,user interface design,0,0,0.5,1,74.4186046511628,0
+single page application,progressive web application,0,0,0.2,0,68.0,0
+server side rendering,client side rendering,0,0,0.5,1,76.19047619047619,0
+static site generation,dynamic page rendering,0,0,0.0,0,54.54545454545454,0
+object relational mapping,database normalization,0,0,0.0,0,42.553191489361694,0
+create read update delete,database indexing,0,0,0.0,0,38.095238095238095,0
+role based access control,attribute based access control,0,0,0.6,1,83.63636363636364,0
+domain name system,dynamic host configuration protocol,0,0,0.0,0,30.188679245283023,0
+hypertext transfer protocol,file transfer protocol,0,0,0.5,1,77.55102040816327,0
+transport layer security,secure shell,0,0,0.0,0,33.333333333333336,0
+transmission control protocol,user datagram protocol,0,0,0.2,0,50.98039215686274,0
+representational state transfer,remote procedure call,0,0,0.0,0,34.61538461538461,0
+javascript object notation,yaml,0,0,0.0,0,6.666666666666665,0
+extensible markup language,hypertext markup language,0,0,0.5,1,74.50980392156863,0
+asynchronous programming,parallel programming,0,0,0.3333333333333333,0,63.63636363636363,0
+event driven architecture,layered architecture,0,0,0.25,0,71.11111111111111,0
+microservice architecture,monolithic architecture,0,0,0.3333333333333333,0,70.83333333333333,0
+distributed version control,centralized version control,0,0,0.5,1,77.77777777777779,0
+automated software deployment,automated software testing,0,0,0.5,1,76.36363636363637,0
+application performance monitoring,application security monitoring,0,0,0.5,1,76.92307692307692,0
+end to end testing,unit testing,0,0,0.25,0,66.66666666666667,0
+acceptance testing,regression testing,0,0,0.3333333333333333,0,55.55555555555556,0
+natural language generation,natural language understanding,0,0,0.5,1,80.70175438596492,0
+named entity recognition,sentiment analysis,0,0,0.0,0,38.095238095238095,0
+optical character recognition,image classification,0,0,0.0,0,40.816326530612244,0
+automatic speech recognition,speaker recognition,0,0,0.25,0,68.08510638297872,0
+text to speech,speech to text,0,0,1.0,1,42.85714285714286,0
+principal component analysis,factor analysis,0,0,0.25,0,55.81395348837209,0
+linear discriminant analysis,logistic regression,0,0,0.0,0,29.78723404255319,0
+support vector machine,random forest,0,0,0.0,0,28.57142857142857,0
+k nearest neighbors,k means clustering,0,0,0.2,0,48.64864864864865,0
+convolutional neural network,recurrent neural network,0,0,0.5,1,69.23076923076923,0
+long short term memory,gated recurrent unit,0,0,0.0,0,28.57142857142857,0
+generative adversarial network,variational autoencoder,0,0,0.0,0,41.509433962264154,0
+reinforcement learning from human feedback,supervised fine tuning,0,0,0.0,0,31.25,0
+multi factor authentication,single sign on,0,0,0.0,0,24.390243902439025,0
+single sign on,passwordless authentication,0,0,0.0,0,34.14634146341463,0
+database replication,database sharding,0,0,0.3333333333333333,0,64.86486486486487,0
+data warehousing,data lake architecture,0,0,0.25,0,47.36842105263158,0
+load balancing,auto scaling,0,0,0.0,0,53.84615384615385,0
+containerization,virtualization,0,0,0.0,0,60.0,0
+message queuing,event streaming,0,0,0.0,0,46.666666666666664,0
+data encryption,data compression,0,0,0.3333333333333333,0,64.51612903225806,0
+static code analysis,dynamic code analysis,0,0,0.5,1,82.92682926829268,0
+blue green deployment,canary deployment,0,0,0.25,0,63.1578947368421,0

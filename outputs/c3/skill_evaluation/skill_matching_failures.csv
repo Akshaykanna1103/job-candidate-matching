@@ -1,0 +1,75 @@
+jd_skill,cv_skill,label,exact_prediction,jaccard_score,jaccard_prediction,rapidfuzz_score,rapidfuzz_prediction,method,error_type
+Python,python3,1,1,0.0,0,92.3076923076923,1,jaccard,False Negative
+JavaScript,JS,1,1,0.0,0,33.333333333333336,0,jaccard,False Negative
+TypeScript,TS,1,1,0.0,0,33.333333333333336,0,jaccard,False Negative
+Machine Learning,ML,1,1,0.0,0,22.22222222222222,0,jaccard,False Negative
+Deep Learning,DL,1,1,0.0,0,26.66666666666667,0,jaccard,False Negative
+Artificial Intelligence,AI,1,1,0.0,0,16.000000000000004,0,jaccard,False Negative
+Natural Language Processing,NLP,1,1,0.0,0,19.999999999999996,0,jaccard,False Negative
+Computer Vision,CV,1,1,0.0,0,23.529411764705888,0,jaccard,False Negative
+Scikit-learn,sklearn,1,1,0.0,0,73.6842105263158,0,jaccard,False Negative
+TensorFlow,TF,1,1,0.0,0,33.333333333333336,0,jaccard,False Negative
+PyTorch,torch,1,1,0.0,0,83.33333333333334,0,jaccard,False Negative
+OpenCV,open cv,1,1,0.0,0,92.3076923076923,1,jaccard,False Negative
+PostgreSQL,postgres,1,1,0.0,0,88.88888888888889,1,jaccard,False Negative
+MySQL,my sql,1,1,0.0,0,90.9090909090909,1,jaccard,False Negative
+MongoDB,mongo db,1,1,0.0,0,93.33333333333333,1,jaccard,False Negative
+Power BI,PowerBI,1,1,0.0,0,93.33333333333333,1,jaccard,False Negative
+Data Visualisation,Data Visualization,1,1,0.3333333333333333,0,94.44444444444444,1,jaccard,False Negative
+Data Analytics,Data Analysis,1,1,0.3333333333333333,0,88.88888888888889,1,jaccard,False Negative
+HTML5,HTML,1,1,0.0,0,88.88888888888889,1,jaccard,False Negative
+CSS3,CSS,1,1,0.0,0,85.71428571428572,1,jaccard,False Negative
+ReactJS,React,1,1,0.0,0,83.33333333333334,0,jaccard,False Negative
+React.js,React,1,1,0.0,0,76.92307692307692,0,jaccard,False Negative
+AngularJS,Angular,1,1,0.0,0,87.5,1,jaccard,False Negative
+VueJS,Vue.js,1,1,0.0,0,90.9090909090909,1,jaccard,False Negative
+NodeJS,Node.js,1,1,0.0,0,92.3076923076923,1,jaccard,False Negative
+ExpressJS,Express.js,1,1,0.0,0,94.73684210526316,1,jaccard,False Negative
+NextJS,Next.js,1,1,0.0,0,92.3076923076923,1,jaccard,False Negative
+Fast API,FastAPI,1,1,0.0,0,93.33333333333333,1,jaccard,False Negative
+RESTful API,REST API,1,1,0.3333333333333333,0,84.21052631578947,0,jaccard,False Negative
+Graph QL,GraphQL,1,1,0.0,0,93.33333333333333,1,jaccard,False Negative
+SpringBoot,Spring Boot,1,1,0.0,0,95.23809523809523,1,jaccard,False Negative
+Amazon Web Services,AWS,1,1,0.0,0,27.27272727272727,0,jaccard,False Negative
+K8s,Kubernetes,1,1,0.0,0,30.76923076923077,0,jaccard,False Negative
+PySpark,Py Spark,1,1,0.0,0,93.33333333333333,1,jaccard,False Negative
+Large Language Model,LLM,1,1,0.0,0,26.086956521739136,0,jaccard,False Negative
+Large Language Models,LLMs,1,1,0.0,0,31.999999999999996,0,jaccard,False Negative
+Retrieval-Augmented Generation,RAG,1,1,0.0,0,18.181818181818176,0,jaccard,False Negative
+Vector Database,Vector DB,1,1,0.3333333333333333,0,75.0,0,jaccard,False Negative
+Object-Oriented Programming,OOP,1,1,0.0,0,19.999999999999996,0,jaccard,False Negative
+Data Structures and Algorithms,DSA,1,1,0.0,0,18.181818181818176,0,jaccard,False Negative
+Software Engineering,Software Development,1,1,0.3333333333333333,0,65.0,0,jaccard,False Negative
+Statistical Analysis,Statistics,1,1,0.0,0,66.66666666666667,0,jaccard,False Negative
+Microsoft Excel,MS Excel,1,1,0.3333333333333333,0,69.56521739130434,0,jaccard,False Negative
+JavaScript,JS,1,1,0.0,0,33.333333333333336,0,rapidfuzz,False Negative
+TypeScript,TS,1,1,0.0,0,33.333333333333336,0,rapidfuzz,False Negative
+Machine Learning,ML,1,1,0.0,0,22.22222222222222,0,rapidfuzz,False Negative
+Deep Learning,DL,1,1,0.0,0,26.66666666666667,0,rapidfuzz,False Negative
+Artificial Intelligence,AI,1,1,0.0,0,16.000000000000004,0,rapidfuzz,False Negative
+Natural Language Processing,NLP,1,1,0.0,0,19.999999999999996,0,rapidfuzz,False Negative
+Computer Vision,CV,1,1,0.0,0,23.529411764705888,0,rapidfuzz,False Negative
+Scikit-learn,sklearn,1,1,0.0,0,73.6842105263158,0,rapidfuzz,False Negative
+TensorFlow,TF,1,1,0.0,0,33.333333333333336,0,rapidfuzz,False Negative
+PyTorch,torch,1,1,0.0,0,83.33333333333334,0,rapidfuzz,False Negative
+Microsoft Excel,Excel,1,1,0.5,1,50.0,0,rapidfuzz,False Negative
+ReactJS,React,1,1,0.0,0,83.33333333333334,0,rapidfuzz,False Negative
+React.js,React,1,1,0.0,0,76.92307692307692,0,rapidfuzz,False Negative
+RESTful API,REST API,1,1,0.3333333333333333,0,84.21052631578947,0,rapidfuzz,False Negative
+Amazon Web Services,AWS,1,1,0.0,0,27.27272727272727,0,rapidfuzz,False Negative
+Microsoft Azure,Azure,1,1,0.5,1,50.0,0,rapidfuzz,False Negative
+Google Cloud,Google Cloud Platform,1,1,0.6666666666666666,1,72.72727272727273,0,rapidfuzz,False Negative
+K8s,Kubernetes,1,1,0.0,0,30.76923076923077,0,rapidfuzz,False Negative
+Apache Spark,Spark,1,1,0.5,1,58.82352941176471,0,rapidfuzz,False Negative
+Apache Kafka,Kafka,1,1,0.5,1,58.82352941176471,0,rapidfuzz,False Negative
+Apache Hadoop,Hadoop,1,1,0.5,1,63.1578947368421,0,rapidfuzz,False Negative
+Large Language Model,LLM,1,1,0.0,0,26.086956521739136,0,rapidfuzz,False Negative
+Large Language Models,LLMs,1,1,0.0,0,31.999999999999996,0,rapidfuzz,False Negative
+Retrieval-Augmented Generation,RAG,1,1,0.0,0,18.181818181818176,0,rapidfuzz,False Negative
+Vector Database,Vector DB,1,1,0.3333333333333333,0,75.0,0,rapidfuzz,False Negative
+Object-Oriented Programming,OOP,1,1,0.0,0,19.999999999999996,0,rapidfuzz,False Negative
+Data Structures and Algorithms,DSA,1,1,0.0,0,18.181818181818176,0,rapidfuzz,False Negative
+Software Engineering,Software Development,1,1,0.3333333333333333,0,65.0,0,rapidfuzz,False Negative
+Statistical Analysis,Statistics,1,1,0.0,0,66.66666666666667,0,rapidfuzz,False Negative
+Core Java,Java,1,1,0.5,1,61.53846153846154,0,rapidfuzz,False Negative
+Microsoft Excel,MS Excel,1,1,0.3333333333333333,0,69.56521739130434,0,rapidfuzz,False Negative

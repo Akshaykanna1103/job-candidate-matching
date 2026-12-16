@@ -1,0 +1,40 @@
+{
+    "method": "TF-IDF",
+    "random_seed": 42,
+    "configuration": {
+        "ngram_range": [
+            1,
+            2
+        ],
+        "min_df": 1,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "normalization": "L2",
+        "tokenization": "Whitespace tokenization of preprocessed text"
+    },
+    "training": {
+        "training_cv_documents": 210,
+        "known_jd_documents": 6,
+        "total_fitting_documents": 216
+    },
+    "representation": {
+        "vocabulary_size": 1193,
+        "cv_matrix_shape": [
+            300,
+            1193
+        ],
+        "jd_matrix_shape": [
+            6,
+            1193
+        ],
+        "cv_matrix_nonzero": 22861,
+        "jd_matrix_nonzero": 2009
+    },
+    "similarity": {
+        "total_pairs": 1800,
+        "mean": 0.03529106864613263,
+        "std": 0.032910369541197027,
+        "minimum": 0.008318029299603843,
+        "maximum": 0.153490412595462
+    }
+}

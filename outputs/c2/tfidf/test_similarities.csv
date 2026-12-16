@@ -1,0 +1,271 @@
+candidate_id,jd_id,candidate_family,jd_family,label,tfidf_cosine_similarity
+CAND_0005,JD_001,Data Science,Data Science,1,0.10462244805759278
+CAND_0005,JD_002,Data Science,Data Analyst,0,0.02345871648068147
+CAND_0005,JD_003,Data Science,Machine Learning Engineer,0,0.023742572536199633
+CAND_0005,JD_004,Data Science,Software Developer,0,0.015273012829475378
+CAND_0005,JD_005,Data Science,Web Developer,0,0.010687922627948272
+CAND_0005,JD_006,Data Science,Business Analyst,0,0.01672548025606309
+CAND_0008,JD_001,Data Science,Data Science,1,0.10486962188973897
+CAND_0008,JD_002,Data Science,Data Analyst,0,0.024864186161907248
+CAND_0008,JD_003,Data Science,Machine Learning Engineer,0,0.03269968191099455
+CAND_0008,JD_004,Data Science,Software Developer,0,0.01623202949838153
+CAND_0008,JD_005,Data Science,Web Developer,0,0.011232822403639315
+CAND_0008,JD_006,Data Science,Business Analyst,0,0.022534771793185887
+CAND_0012,JD_001,Data Science,Data Science,1,0.09196492492056502
+CAND_0012,JD_002,Data Science,Data Analyst,0,0.023788093916493
+CAND_0012,JD_003,Data Science,Machine Learning Engineer,0,0.0365461099619394
+CAND_0012,JD_004,Data Science,Software Developer,0,0.0153573127711061
+CAND_0012,JD_005,Data Science,Web Developer,0,0.010168159016370826
+CAND_0012,JD_006,Data Science,Business Analyst,0,0.01737907085756657
+CAND_0028,JD_001,Data Science,Data Science,1,0.1076233406179279
+CAND_0028,JD_002,Data Science,Data Analyst,0,0.02109998312407921
+CAND_0028,JD_003,Data Science,Machine Learning Engineer,0,0.039606447454214704
+CAND_0028,JD_004,Data Science,Software Developer,0,0.01684319162326345
+CAND_0028,JD_005,Data Science,Web Developer,0,0.011158530089602383
+CAND_0028,JD_006,Data Science,Business Analyst,0,0.01789853491326489
+CAND_0034,JD_001,Data Science,Data Science,1,0.1085371960541291
+CAND_0034,JD_002,Data Science,Data Analyst,0,0.020255415554405003
+CAND_0034,JD_003,Data Science,Machine Learning Engineer,0,0.06288167297204869
+CAND_0034,JD_004,Data Science,Software Developer,0,0.016247363452707348
+CAND_0034,JD_005,Data Science,Web Developer,0,0.011721830333417624
+CAND_0034,JD_006,Data Science,Business Analyst,0,0.014582510397961492
+CAND_0035,JD_001,Data Science,Data Science,1,0.07993669955173992
+CAND_0035,JD_002,Data Science,Data Analyst,0,0.02710730896843625
+CAND_0035,JD_003,Data Science,Machine Learning Engineer,0,0.04378364140794692
+CAND_0035,JD_004,Data Science,Software Developer,0,0.01645505149081794
+CAND_0035,JD_005,Data Science,Web Developer,0,0.010524309333472419
+CAND_0035,JD_006,Data Science,Business Analyst,0,0.02006888239465668
+CAND_0039,JD_001,Data Science,Data Science,1,0.07312646500750196
+CAND_0039,JD_002,Data Science,Data Analyst,0,0.025090724376912683
+CAND_0039,JD_003,Data Science,Machine Learning Engineer,0,0.031159682575583277
+CAND_0039,JD_004,Data Science,Software Developer,0,0.014278442124824651
+CAND_0039,JD_005,Data Science,Web Developer,0,0.010421449287892477
+CAND_0039,JD_006,Data Science,Business Analyst,0,0.01774395635997218
+CAND_0049,JD_001,Data Science,Data Science,1,0.08600693961317156
+CAND_0049,JD_002,Data Science,Data Analyst,0,0.02545708618626742
+CAND_0049,JD_003,Data Science,Machine Learning Engineer,0,0.02682407987988731
+CAND_0049,JD_004,Data Science,Software Developer,0,0.016438956122327836
+CAND_0049,JD_005,Data Science,Web Developer,0,0.010876491408183806
+CAND_0049,JD_006,Data Science,Business Analyst,0,0.017510272473609128
+CAND_0056,JD_001,Data Analyst,Data Science,0,0.02819260176038739
+CAND_0056,JD_002,Data Analyst,Data Analyst,1,0.0896135599116332
+CAND_0056,JD_003,Data Analyst,Machine Learning Engineer,0,0.010518661918868029
+CAND_0056,JD_004,Data Analyst,Software Developer,0,0.013901210576005988
+CAND_0056,JD_005,Data Analyst,Web Developer,0,0.010529352456750149
+CAND_0056,JD_006,Data Analyst,Business Analyst,0,0.041049242030448616
+CAND_0057,JD_001,Data Analyst,Data Science,0,0.02888204381707406
+CAND_0057,JD_002,Data Analyst,Data Analyst,1,0.11221625612050774
+CAND_0057,JD_003,Data Analyst,Machine Learning Engineer,0,0.011875826684076855
+CAND_0057,JD_004,Data Analyst,Software Developer,0,0.016418530092776416
+CAND_0057,JD_005,Data Analyst,Web Developer,0,0.010835887199713507
+CAND_0057,JD_006,Data Analyst,Business Analyst,0,0.040880461237806774
+CAND_0058,JD_001,Data Analyst,Data Science,0,0.024716099968423284
+CAND_0058,JD_002,Data Analyst,Data Analyst,1,0.09251060593161926
+CAND_0058,JD_003,Data Analyst,Machine Learning Engineer,0,0.012049629537455232
+CAND_0058,JD_004,Data Analyst,Software Developer,0,0.014079406722043936
+CAND_0058,JD_005,Data Analyst,Web Developer,0,0.010994470527366946
+CAND_0058,JD_006,Data Analyst,Business Analyst,0,0.03847508050099833
+CAND_0067,JD_001,Data Analyst,Data Science,0,0.026624016887453417
+CAND_0067,JD_002,Data Analyst,Data Analyst,1,0.07004205500967672
+CAND_0067,JD_003,Data Analyst,Machine Learning Engineer,0,0.015712936244898904
+CAND_0067,JD_004,Data Analyst,Software Developer,0,0.019302257043721082
+CAND_0067,JD_005,Data Analyst,Web Developer,0,0.013474714785798337
+CAND_0067,JD_006,Data Analyst,Business Analyst,0,0.029769177978104293
+CAND_0070,JD_001,Data Analyst,Data Science,0,0.029812026526998013
+CAND_0070,JD_002,Data Analyst,Data Analyst,1,0.08563518702900372
+CAND_0070,JD_003,Data Analyst,Machine Learning Engineer,0,0.014829438449573712
+CAND_0070,JD_004,Data Analyst,Software Developer,0,0.017774791615711345
+CAND_0070,JD_005,Data Analyst,Web Developer,0,0.012717066398486042
+CAND_0070,JD_006,Data Analyst,Business Analyst,0,0.03955668571076192
+CAND_0085,JD_001,Data Analyst,Data Science,0,0.024071154875025213
+CAND_0085,JD_002,Data Analyst,Data Analyst,1,0.0826182712010696
+CAND_0085,JD_003,Data Analyst,Machine Learning Engineer,0,0.012683686554231077
+CAND_0085,JD_004,Data Analyst,Software Developer,0,0.0167193989815627
+CAND_0085,JD_005,Data Analyst,Web Developer,0,0.012696577493462587
+CAND_0085,JD_006,Data Analyst,Business Analyst,0,0.028708420864340365
+CAND_0094,JD_001,Data Analyst,Data Science,0,0.038703748985540756
+CAND_0094,JD_002,Data Analyst,Data Analyst,1,0.08699009698760996
+CAND_0094,JD_003,Data Analyst,Machine Learning Engineer,0,0.014315671459092431
+CAND_0094,JD_004,Data Analyst,Software Developer,0,0.018460075622874075
+CAND_0094,JD_005,Data Analyst,Web Developer,0,0.012276482693747804
+CAND_0094,JD_006,Data Analyst,Business Analyst,0,0.03807250146518797
+CAND_0113,JD_001,Machine Learning Engineer,Data Science,0,0.036005178250907585
+CAND_0113,JD_002,Machine Learning Engineer,Data Analyst,0,0.015047574032300112
+CAND_0113,JD_003,Machine Learning Engineer,Machine Learning Engineer,1,0.10039958553274135
+CAND_0113,JD_004,Machine Learning Engineer,Software Developer,0,0.027484267645189263
+CAND_0113,JD_005,Machine Learning Engineer,Web Developer,0,0.021299288541633484
+CAND_0113,JD_006,Machine Learning Engineer,Business Analyst,0,0.01269666628860341
+CAND_0120,JD_001,Machine Learning Engineer,Data Science,0,0.034294982541106016
+CAND_0120,JD_002,Machine Learning Engineer,Data Analyst,0,0.016157854597527017
+CAND_0120,JD_003,Machine Learning Engineer,Machine Learning Engineer,1,0.11096252380102292
+CAND_0120,JD_004,Machine Learning Engineer,Software Developer,0,0.027568174167695064
+CAND_0120,JD_005,Machine Learning Engineer,Web Developer,0,0.024176880030500014
+CAND_0120,JD_006,Machine Learning Engineer,Business Analyst,0,0.013795165859109434
+CAND_0128,JD_001,Machine Learning Engineer,Data Science,0,0.030698330753010466
+CAND_0128,JD_002,Machine Learning Engineer,Data Analyst,0,0.012620161328082571
+CAND_0128,JD_003,Machine Learning Engineer,Machine Learning Engineer,1,0.1259078045714255
+CAND_0128,JD_004,Machine Learning Engineer,Software Developer,0,0.024505663148070195
+CAND_0128,JD_005,Machine Learning Engineer,Web Developer,0,0.020610545963352236
+CAND_0128,JD_006,Machine Learning Engineer,Business Analyst,0,0.01159285606895736
+CAND_0129,JD_001,Machine Learning Engineer,Data Science,0,0.037697691529196255
+CAND_0129,JD_002,Machine Learning Engineer,Data Analyst,0,0.014485965600067721
+CAND_0129,JD_003,Machine Learning Engineer,Machine Learning Engineer,1,0.1050800295146737
+CAND_0129,JD_004,Machine Learning Engineer,Software Developer,0,0.027640431187665154
+CAND_0129,JD_005,Machine Learning Engineer,Web Developer,0,0.022203592824451966
+CAND_0129,JD_006,Machine Learning Engineer,Business Analyst,0,0.012222798884222187
+CAND_0132,JD_001,Machine Learning Engineer,Data Science,0,0.05518563116970643
+CAND_0132,JD_002,Machine Learning Engineer,Data Analyst,0,0.01612967907685974
+CAND_0132,JD_003,Machine Learning Engineer,Machine Learning Engineer,1,0.1211458910721705
+CAND_0132,JD_004,Machine Learning Engineer,Software Developer,0,0.026151146826315263
+CAND_0132,JD_005,Machine Learning Engineer,Web Developer,0,0.02003052479980302
+CAND_0132,JD_006,Machine Learning Engineer,Business Analyst,0,0.013112940770797223
+CAND_0139,JD_001,Machine Learning Engineer,Data Science,0,0.03426683083860603
+CAND_0139,JD_002,Machine Learning Engineer,Data Analyst,0,0.012233864880477462
+CAND_0139,JD_003,Machine Learning Engineer,Machine Learning Engineer,1,0.14068761155160622
+CAND_0139,JD_004,Machine Learning Engineer,Software Developer,0,0.024212442099845927
+CAND_0139,JD_005,Machine Learning Engineer,Web Developer,0,0.019979668078207613
+CAND_0139,JD_006,Machine Learning Engineer,Business Analyst,0,0.011238004890702574
+CAND_0142,JD_001,Machine Learning Engineer,Data Science,0,0.026497658715950268
+CAND_0142,JD_002,Machine Learning Engineer,Data Analyst,0,0.017491101613948318
+CAND_0142,JD_003,Machine Learning Engineer,Machine Learning Engineer,1,0.09421184273638891
+CAND_0142,JD_004,Machine Learning Engineer,Software Developer,0,0.01972923619578874
+CAND_0142,JD_005,Machine Learning Engineer,Web Developer,0,0.016353845428897226
+CAND_0142,JD_006,Machine Learning Engineer,Business Analyst,0,0.01511439921385705
+CAND_0143,JD_001,Machine Learning Engineer,Data Science,0,0.02406261494343664
+CAND_0143,JD_002,Machine Learning Engineer,Data Analyst,0,0.011655971084813525
+CAND_0143,JD_003,Machine Learning Engineer,Machine Learning Engineer,1,0.0939042954327003
+CAND_0143,JD_004,Machine Learning Engineer,Software Developer,0,0.013704748744940654
+CAND_0143,JD_005,Machine Learning Engineer,Web Developer,0,0.012680525809637327
+CAND_0143,JD_006,Machine Learning Engineer,Business Analyst,0,0.011559078682630307
+CAND_0151,JD_001,Software Developer,Data Science,0,0.01732118040434877
+CAND_0151,JD_002,Software Developer,Data Analyst,0,0.015404523508911933
+CAND_0151,JD_003,Software Developer,Machine Learning Engineer,0,0.012885127071959657
+CAND_0151,JD_004,Software Developer,Software Developer,1,0.07632811316186415
+CAND_0151,JD_005,Software Developer,Web Developer,0,0.010747379159436432
+CAND_0151,JD_006,Software Developer,Business Analyst,0,0.013185124948307442
+CAND_0153,JD_001,Software Developer,Data Science,0,0.019286682169529
+CAND_0153,JD_002,Software Developer,Data Analyst,0,0.02608480188319575
+CAND_0153,JD_003,Software Developer,Machine Learning Engineer,0,0.024106759065985615
+CAND_0153,JD_004,Software Developer,Software Developer,1,0.08285517285535511
+CAND_0153,JD_005,Software Developer,Web Developer,0,0.019782843972882578
+CAND_0153,JD_006,Software Developer,Business Analyst,0,0.013112314551039884
+CAND_0167,JD_001,Software Developer,Data Science,0,0.01748755915122201
+CAND_0167,JD_002,Software Developer,Data Analyst,0,0.015353524843981843
+CAND_0167,JD_003,Software Developer,Machine Learning Engineer,0,0.020827939226717593
+CAND_0167,JD_004,Software Developer,Software Developer,1,0.08087525479507546
+CAND_0167,JD_005,Software Developer,Web Developer,0,0.016691895328017296
+CAND_0167,JD_006,Software Developer,Business Analyst,0,0.013163797032657394
+CAND_0169,JD_001,Software Developer,Data Science,0,0.01680723047841522
+CAND_0169,JD_002,Software Developer,Data Analyst,0,0.015010640360761177
+CAND_0169,JD_003,Software Developer,Machine Learning Engineer,0,0.013675972865613015
+CAND_0169,JD_004,Software Developer,Software Developer,1,0.08780560502909297
+CAND_0169,JD_005,Software Developer,Web Developer,0,0.010068651151590228
+CAND_0169,JD_006,Software Developer,Business Analyst,0,0.01132346954088027
+CAND_0176,JD_001,Software Developer,Data Science,0,0.01688517998895299
+CAND_0176,JD_002,Software Developer,Data Analyst,0,0.019602082516910153
+CAND_0176,JD_003,Software Developer,Machine Learning Engineer,0,0.013809825158176192
+CAND_0176,JD_004,Software Developer,Software Developer,1,0.08038758104182352
+CAND_0176,JD_005,Software Developer,Web Developer,0,0.01068019148898668
+CAND_0176,JD_006,Software Developer,Business Analyst,0,0.012317897483932872
+CAND_0178,JD_001,Software Developer,Data Science,0,0.0188244000778363
+CAND_0178,JD_002,Software Developer,Data Analyst,0,0.015128764178354018
+CAND_0178,JD_003,Software Developer,Machine Learning Engineer,0,0.01620097292938017
+CAND_0178,JD_004,Software Developer,Software Developer,1,0.12754762884424833
+CAND_0178,JD_005,Software Developer,Web Developer,0,0.01417119877444627
+CAND_0178,JD_006,Software Developer,Business Analyst,0,0.012740624723429808
+CAND_0187,JD_001,Software Developer,Data Science,0,0.015471858997492042
+CAND_0187,JD_002,Software Developer,Data Analyst,0,0.01338821048240922
+CAND_0187,JD_003,Software Developer,Machine Learning Engineer,0,0.020362864369866913
+CAND_0187,JD_004,Software Developer,Software Developer,1,0.08348516700438338
+CAND_0187,JD_005,Software Developer,Web Developer,0,0.016319175744685405
+CAND_0187,JD_006,Software Developer,Business Analyst,0,0.011260865084817478
+CAND_0196,JD_001,Software Developer,Data Science,0,0.015137754295372494
+CAND_0196,JD_002,Software Developer,Data Analyst,0,0.012091184565122582
+CAND_0196,JD_003,Software Developer,Machine Learning Engineer,0,0.013231778409168757
+CAND_0196,JD_004,Software Developer,Software Developer,1,0.08619270266463812
+CAND_0196,JD_005,Software Developer,Web Developer,0,0.01103651820605239
+CAND_0196,JD_006,Software Developer,Business Analyst,0,0.011990674370885586
+CAND_0211,JD_001,Web Developer,Data Science,0,0.012694598163305319
+CAND_0211,JD_002,Web Developer,Data Analyst,0,0.010480203890306839
+CAND_0211,JD_003,Web Developer,Machine Learning Engineer,0,0.0178832903576292
+CAND_0211,JD_004,Web Developer,Software Developer,0,0.019567247772788558
+CAND_0211,JD_005,Web Developer,Web Developer,1,0.11421872034082717
+CAND_0211,JD_006,Web Developer,Business Analyst,0,0.009476027414656134
+CAND_0223,JD_001,Web Developer,Data Science,0,0.010778563388777687
+CAND_0223,JD_002,Web Developer,Data Analyst,0,0.010760430323782478
+CAND_0223,JD_003,Web Developer,Machine Learning Engineer,0,0.015448620179055322
+CAND_0223,JD_004,Web Developer,Software Developer,0,0.016439036991984894
+CAND_0223,JD_005,Web Developer,Web Developer,1,0.12768290838369428
+CAND_0223,JD_006,Web Developer,Business Analyst,0,0.010670982268789028
+CAND_0231,JD_001,Web Developer,Data Science,0,0.010417084304729152
+CAND_0231,JD_002,Web Developer,Data Analyst,0,0.009625019753778916
+CAND_0231,JD_003,Web Developer,Machine Learning Engineer,0,0.010698989241004563
+CAND_0231,JD_004,Web Developer,Software Developer,0,0.01177162447974458
+CAND_0231,JD_005,Web Developer,Web Developer,1,0.08579434127802496
+CAND_0231,JD_006,Web Developer,Business Analyst,0,0.009545010007853958
+CAND_0233,JD_001,Web Developer,Data Science,0,0.009172484533391726
+CAND_0233,JD_002,Web Developer,Data Analyst,0,0.009157053417740015
+CAND_0233,JD_003,Web Developer,Machine Learning Engineer,0,0.016830834165123487
+CAND_0233,JD_004,Web Developer,Software Developer,0,0.01787534175741977
+CAND_0233,JD_005,Web Developer,Web Developer,1,0.10450978941243151
+CAND_0233,JD_006,Web Developer,Business Analyst,0,0.009080933728002548
+CAND_0235,JD_001,Web Developer,Data Science,0,0.009123718154013138
+CAND_0235,JD_002,Web Developer,Data Analyst,0,0.009108369079343604
+CAND_0235,JD_003,Web Developer,Machine Learning Engineer,0,0.014032596904800385
+CAND_0235,JD_004,Web Developer,Software Developer,0,0.015061768669990039
+CAND_0235,JD_005,Web Developer,Web Developer,1,0.09962965538002226
+CAND_0235,JD_006,Web Developer,Business Analyst,0,0.009032654087117958
+CAND_0240,JD_001,Web Developer,Data Science,0,0.011105497264279725
+CAND_0240,JD_002,Web Developer,Data Analyst,0,0.011086814189696063
+CAND_0240,JD_003,Web Developer,Machine Learning Engineer,0,0.020142383850790313
+CAND_0240,JD_004,Web Developer,Software Developer,0,0.021178100980803933
+CAND_0240,JD_005,Web Developer,Web Developer,1,0.12307968664498076
+CAND_0240,JD_006,Web Developer,Business Analyst,0,0.010994653008823001
+CAND_0248,JD_001,Web Developer,Data Science,0,0.011275597233939795
+CAND_0248,JD_002,Web Developer,Data Analyst,0,0.011256627995635208
+CAND_0248,JD_003,Web Developer,Machine Learning Engineer,0,0.012256175194237055
+CAND_0248,JD_004,Web Developer,Software Developer,0,0.013278161074363692
+CAND_0248,JD_005,Web Developer,Web Developer,1,0.1013833902182167
+CAND_0248,JD_006,Web Developer,Business Analyst,0,0.011163055206285976
+CAND_0258,JD_001,Business Analyst,Data Science,0,0.04208668196120217
+CAND_0258,JD_002,Business Analyst,Data Analyst,0,0.05668358597064269
+CAND_0258,JD_003,Business Analyst,Machine Learning Engineer,0,0.03384299900877967
+CAND_0258,JD_004,Business Analyst,Software Developer,0,0.03540345178738739
+CAND_0258,JD_005,Business Analyst,Web Developer,0,0.033877395005698155
+CAND_0258,JD_006,Business Analyst,Business Analyst,1,0.14081513403103657
+CAND_0265,JD_001,Business Analyst,Data Science,0,0.03713580026769895
+CAND_0265,JD_002,Business Analyst,Data Analyst,0,0.05503402006607328
+CAND_0265,JD_003,Business Analyst,Machine Learning Engineer,0,0.0327132270664521
+CAND_0265,JD_004,Business Analyst,Software Developer,0,0.03502252853764375
+CAND_0265,JD_005,Business Analyst,Web Developer,0,0.03274647483084435
+CAND_0265,JD_006,Business Analyst,Business Analyst,1,0.11194257541359832
+CAND_0271,JD_001,Business Analyst,Data Science,0,0.03664282303037742
+CAND_0271,JD_002,Business Analyst,Data Analyst,0,0.04659835604655735
+CAND_0271,JD_003,Business Analyst,Machine Learning Engineer,0,0.029947939072512395
+CAND_0271,JD_004,Business Analyst,Software Developer,0,0.03258187986873884
+CAND_0271,JD_005,Business Analyst,Web Developer,0,0.029978376363834762
+CAND_0271,JD_006,Business Analyst,Business Analyst,1,0.14800924249032457
+CAND_0279,JD_001,Business Analyst,Data Science,0,0.037882207964509564
+CAND_0279,JD_002,Business Analyst,Data Analyst,0,0.05445286844183822
+CAND_0279,JD_003,Business Analyst,Machine Learning Engineer,0,0.02447503617394659
+CAND_0279,JD_004,Business Analyst,Software Developer,0,0.026171720560649248
+CAND_0279,JD_005,Business Analyst,Web Developer,0,0.024499911134602426
+CAND_0279,JD_006,Business Analyst,Business Analyst,1,0.09863075942688948
+CAND_0286,JD_001,Business Analyst,Data Science,0,0.04293940100004147
+CAND_0286,JD_002,Business Analyst,Data Analyst,0,0.054978666822368454
+CAND_0286,JD_003,Business Analyst,Machine Learning Engineer,0,0.03004153985882533
+CAND_0286,JD_004,Business Analyst,Software Developer,0,0.03266228596218246
+CAND_0286,JD_005,Business Analyst,Web Developer,0,0.03007207228038
+CAND_0286,JD_006,Business Analyst,Business Analyst,1,0.1302499539207105
+CAND_0289,JD_001,Business Analyst,Data Science,0,0.03829236205189433
+CAND_0289,JD_002,Business Analyst,Data Analyst,0,0.05175112567394593
+CAND_0289,JD_003,Business Analyst,Machine Learning Engineer,0,0.02811000306855864
+CAND_0289,JD_004,Business Analyst,Software Developer,0,0.030216355882980887
+CAND_0289,JD_005,Business Analyst,Web Developer,0,0.028138572391823217
+CAND_0289,JD_006,Business Analyst,Business Analyst,1,0.153490412595462
+CAND_0294,JD_001,Business Analyst,Data Science,0,0.03626805592813327
+CAND_0294,JD_002,Business Analyst,Data Analyst,0,0.04795229024778805
+CAND_0294,JD_003,Business Analyst,Machine Learning Engineer,0,0.030483799857923145
+CAND_0294,JD_004,Business Analyst,Software Developer,0,0.03126017309998944
+CAND_0294,JD_005,Business Analyst,Web Developer,0,0.030514781766048507
+CAND_0294,JD_006,Business Analyst,Business Analyst,1,0.13396182685708105

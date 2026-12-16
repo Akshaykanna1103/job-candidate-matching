@@ -1,0 +1,15 @@
+{
+    "scratch_svm_l2": {
+        "training_time_seconds": 0.06760166701860726,
+        "initial_loss": 0.9236781893816947,
+        "final_loss": 0.08552133550533955
+    },
+    "scratch_svm_l1": {
+        "training_time_seconds": 0.06614912499208003,
+        "initial_loss": 0.9409464128346198,
+        "final_loss": 0.16011186301528643
+    },
+    "sklearn_linear_svc": {
+        "training_time_seconds": 0.0030304579995572567
+    }
+}

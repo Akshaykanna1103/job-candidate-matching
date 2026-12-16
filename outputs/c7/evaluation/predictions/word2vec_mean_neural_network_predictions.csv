@@ -1,0 +1,65 @@
+feedback_id,feedback_text,true_label,predicted_label,correct
+FB_0003,The candidate lacked confidence while discussing technical concepts. limited database management knowledge. and requires significant technical improvement.,0,0,True
+FB_0006,The candidate demonstrated excellent problem-solving ability. The candidate explained previous projects clearly. and is recommended for the next interview round.,1,1,True
+FB_0018,The candidate demonstrated practical project experience. The candidate demonstrated confidence while discussing technical concepts. and demonstrated strong potential.,1,1,True
+FB_0021,The candidate was not able to explain the project architecture clearly. and requires significant technical improvement.,0,0,True
+FB_0037,The applicant provided evidence of poor software development fundamentals and lacks the experience required for this position.,0,0,True
+FB_0051,"Although the candidate initially struggled, they eventually solved the problem. and demonstrated strong potential.",1,1,True
+FB_0055,"Overall, the candidate demonstrated relevant industry experience and is recommended for the next interview round.",1,1,True
+FB_0068,The applicant provided evidence of strong software development fundamentals and meets the major job requirements.,1,1,True
+FB_0069,The candidate demonstrated strong analytical thinking and demonstrated strong potential.,1,1,True
+FB_0079,The applicant did not give up when faced with a difficult problem. and would be a valuable addition to the team.,1,1,True
+FB_0090,The applicant showed enthusiasm for continuous learning. strong technical knowledge. and is recommended for the next interview round.,1,1,True
+FB_0094,The applicant showed good understanding of machine learning. The candidate explained previous projects clearly. and aligns well with the position requirements.,1,1,True
+FB_0104,The candidate explained previous projects clearly. good knowledge of cloud technologies. and meets the major job requirements.,1,1,True
+FB_0118,The candidate struggled during the practical assessment. poor understanding of NLP concepts. and should not be shortlisted at this stage.,0,0,True
+FB_0121,The technical discussion highlighted unclear communication skills and is not recommended for the next interview round.,0,1,False
+FB_0123,The applicant showed limited preparation for the interview. insufficient practical project experience. and could not satisfactorily answer technical questions.,0,0,True
+FB_0129,The candidate struggled to demonstrate poor software development fundamentals. The applicant could not explain previous project contributions. and is not recommended for the next interview round.,0,0,True
+FB_0138,The applicant provided evidence of weak debugging skills. The candidate lacked confidence while discussing technical concepts. and is not suitable for the current position.,0,0,True
+FB_0145,The candidate demonstrated confidence while discussing technical concepts. strong database management knowledge. and demonstrated strong potential.,1,1,True
+FB_0146,"Overall, the candidate demonstrated good understanding of machine learning and is recommended for the next interview round.",1,1,True
+FB_0152,The applicant could not explain previous project contributions. insufficient practical project experience. and should not be shortlisted at this stage.,0,0,True
+FB_0161,The interview revealed insufficient Python and SQL skills. The applicant could not explain previous project contributions. and requires significant technical improvement.,0,0,True
+FB_0178,"Overall, the candidate demonstrated good understanding of NLP concepts and successfully addressed the technical questions.",1,1,True
+FB_0181,The candidate struggled to demonstrate poor understanding of NLP concepts and is not suitable for the current position.,0,0,True
+FB_0190,The applicant was not confident when explaining technical decisions. and is not suitable for the current position.,0,0,True
+FB_0207,The applicant provided practical examples during the interview. effective teamwork and collaboration. and aligns well with the position requirements.,1,1,True
+FB_0212,The candidate connected theoretical knowledge with practical applications. excellent understanding of data structures. and is recommended for the next interview round.,1,1,True
+FB_0220,The applicant provided evidence of poor understanding of NLP concepts and requires significant technical improvement.,0,0,True
+FB_0221,The technical discussion highlighted strong database management knowledge. The candidate demonstrated confidence while discussing technical concepts. and appears suitable for the role.,1,1,True
+FB_0223,The candidate struggled to demonstrate weak problem-solving ability. The applicant could not explain previous project contributions. and needs further development before consideration.,0,0,True
+FB_0224,The candidate successfully demonstrated strong technical knowledge. The applicant showed enthusiasm for continuous learning. and is worth considering for shortlisting.,1,1,True
+FB_0231,The applicant could not explain previous project contributions. insufficient Python and SQL skills. and does not meet the role requirements.,0,0,True
+FB_0247,The applicant showed limited preparation for the interview. weak problem-solving ability. and lacks the experience required for this position.,0,0,True
+FB_0252,"The candidate was not familiar with every tool, yet showed excellent learning ability. and is worth considering for shortlisting.",1,1,True
+FB_0260,"Although the candidate initially struggled, they eventually solved the problem. and demonstrated strong potential.",1,1,True
+FB_0262,"Although the candidate initially struggled, they eventually solved the problem. and demonstrated strong potential.",1,1,True
+FB_0265,The candidate demonstrated confidence while discussing technical concepts. effective teamwork and collaboration. and is worth considering for shortlisting.,1,1,True
+FB_0268,The candidate explained previous projects clearly. effective teamwork and collaboration. and aligns well with the position requirements.,1,1,True
+FB_0271,The applicant was not confident when explaining technical decisions. and needs further development before consideration.,0,0,True
+FB_0277,The applicant did not give up when faced with a difficult problem. and would be a valuable addition to the team.,1,1,True
+FB_0279,The applicant did not give up when faced with a difficult problem. and would be a valuable addition to the team.,1,1,True
+FB_0281,The candidate connected theoretical knowledge with practical applications. practical project experience. and demonstrated strong potential.,1,1,True
+FB_0282,"Although the candidate initially struggled, they eventually solved the problem. and appears suitable for the role.",1,1,True
+FB_0283,The candidate explained previous projects clearly. excellent understanding of data structures. and meets the major job requirements.,1,1,True
+FB_0285,The applicant did not give up when faced with a difficult problem. and would be a valuable addition to the team.,1,1,True
+FB_0309,"Although the candidate initially struggled, they eventually solved the problem. and appears suitable for the role.",1,1,True
+FB_0313,The candidate connected theoretical knowledge with practical applications. strong database management knowledge. and demonstrated strong potential.,1,1,True
+FB_0315,The interview revealed insufficient Python and SQL skills and does not meet the role requirements.,0,0,True
+FB_0327,The applicant was not confident when explaining technical decisions. and needs further development before consideration.,0,0,True
+FB_0329,The applicant provided evidence of weak debugging skills. The applicant showed limited preparation for the interview. and could not satisfactorily answer technical questions.,0,0,True
+FB_0337,"Overall, the candidate demonstrated limited database management knowledge. The candidate struggled during the practical assessment. and should not be shortlisted at this stage.",0,0,True
+FB_0343,The applicant could not explain previous project contributions. insufficient Python and SQL skills. and lacks the experience required for this position.,0,0,True
+FB_0346,The candidate demonstrated effective teamwork and collaboration. The candidate explained previous projects clearly. and appears suitable for the role.,1,1,True
+FB_0351,The candidate demonstrated limited knowledge of cloud technologies. The candidate lacked confidence while discussing technical concepts. and does not meet the role requirements.,0,0,True
+FB_0353,The applicant was not confident when explaining technical decisions. and is not suitable for the current position.,0,0,True
+FB_0355,"Although the candidate initially struggled, they eventually solved the problem. and demonstrated strong potential.",1,1,True
+FB_0359,"Despite several attempts, the candidate could not identify the source of the error. and is not suitable for the current position.",0,0,True
+FB_0361,The candidate demonstrated unclear communication skills and does not meet the role requirements.,0,0,True
+FB_0373,The applicant provided evidence of excellent understanding of data structures. The candidate demonstrated confidence while discussing technical concepts. and demonstrated strong potential.,1,1,True
+FB_0377,The candidate successfully demonstrated clear communication skills. The candidate connected theoretical knowledge with practical applications. and successfully addressed the technical questions.,1,1,True
+FB_0378,The candidate was not able to explain the project architecture clearly. and requires significant technical improvement.,0,0,True
+FB_0386,The candidate was not able to explain the project architecture clearly. and requires significant technical improvement.,0,0,True
+FB_0393,The applicant could not explain previous project contributions. limited analytical thinking. and needs further development before consideration.,0,0,True
+FB_0398,"Although the candidate initially struggled, they eventually solved the problem. and demonstrated strong potential.",1,1,True

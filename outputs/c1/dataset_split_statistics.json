@@ -1,0 +1,30 @@
+{
+    "random_seed": 42,
+    "total_candidates": 300,
+    "total_job_descriptions": 6,
+    "total_pairs": 1800,
+    "positive_pairs": 300,
+    "negative_pairs": 1500,
+    "positive_percentage": 16.67,
+    "negative_percentage": 83.33,
+    "split_statistics": {
+        "train": {
+            "pairs": 1260,
+            "unique_candidates": 210,
+            "positive_pairs": 210,
+            "negative_pairs": 1050
+        },
+        "validation": {
+            "pairs": 270,
+            "unique_candidates": 45,
+            "positive_pairs": 45,
+            "negative_pairs": 225
+        },
+        "test": {
+            "pairs": 270,
+            "unique_candidates": 45,
+            "positive_pairs": 45,
+            "negative_pairs": 225
+        }
+    }
+}

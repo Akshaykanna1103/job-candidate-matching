@@ -1,0 +1,18 @@
+{
+    "input_size": 4,
+    "hidden_size": 8,
+    "learning_rate": 0.01,
+    "epochs": 100,
+    "batch_size": 32,
+    "lambda_reg": 0.001,
+    "random_state": 42,
+    "selected_metric": "validation_macro_f1",
+    "best_validation_macro_f1": 0.9933919087593921,
+    "training_time_seconds": 0.09295462499721907,
+    "features": [
+        "tfidf_similarity",
+        "word2vec_similarity",
+        "skill_jaccard",
+        "skill_fuzzy"
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "representation": "word2vec_mean",
+    "algorithm": "Linear SVM from scratch",
+    "best_config": {
+        "learning_rate": 0.001,
+        "lambda_param": 0.001,
+        "epochs": 100,
+        "batch_size": 32,
+        "regularization": "l2"
+    },
+    "validation_macro_f1": 1.0,
+    "training_time_seconds": 0.01152175001334399
+}
